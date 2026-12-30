@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="lo" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <title>LegacyLift · ການປັບປຸງ API · ແນວຄວາມຄິດໂຄງການ | LoopSpring International</title>
+  <meta name="description" content="ການອ້າງອີງການເຄື່ອນຍ້າຍ Strangler-fig ສະແດງໃຫ້ເຫັນວິທີການທີ່ monolith ສູງອາຍຸຖືກຫໍ່ຢູ່ຫລັງ APIs ຮຸ່ນແລະໄດ້ຮັບການປັບປຸງຄືນໃຫມ່." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://loopspringinternational.com/lo/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="en" href="https://loopspringinternational.com/en/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="ar" href="https://loopspringinternational.com/ar/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="es" href="https://loopspringinternational.com/es/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="pt" href="https://loopspringinternational.com/pt/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="fr" href="https://loopspringinternational.com/fr/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="tr" href="https://loopspringinternational.com/tr/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="ms" href="https://loopspringinternational.com/ms/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="lt" href="https://loopspringinternational.com/lt/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="lv" href="https://loopspringinternational.com/lv/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="id" href="https://loopspringinternational.com/id/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="vi" href="https://loopspringinternational.com/vi/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="th" href="https://loopspringinternational.com/th/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="fil" href="https://loopspringinternational.com/fil/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="si" href="https://loopspringinternational.com/si/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="km" href="https://loopspringinternational.com/km/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="lo" href="https://loopspringinternational.com/lo/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="mn" href="https://loopspringinternational.com/mn/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="kk" href="https://loopspringinternational.com/kk/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="uz" href="https://loopspringinternational.com/uz/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="ru" href="https://loopspringinternational.com/ru/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="ky" href="https://loopspringinternational.com/ky/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="ro" href="https://loopspringinternational.com/ro/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="bg" href="https://loopspringinternational.com/bg/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="sr" href="https://loopspringinternational.com/sr/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="bs" href="https://loopspringinternational.com/bs/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="sq" href="https://loopspringinternational.com/sq/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="mk" href="https://loopspringinternational.com/mk/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="ka" href="https://loopspringinternational.com/ka/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="hy" href="https://loopspringinternational.com/hy/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="az" href="https://loopspringinternational.com/az/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="sw" href="https://loopspringinternational.com/sw/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="am" href="https://loopspringinternational.com/am/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="nl" href="https://loopspringinternational.com/nl/projects/legacylift-api-modernizer/" />
+  <link rel="alternate" hreflang="x-default" href="https://loopspringinternational.com/en/projects/legacylift-api-modernizer/" />
+  
+
+  
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LoopSpring International" />
+  <meta property="og:locale" content="lo_LA" />
+  <meta property="og:title" content="LegacyLift · ການປັບປຸງ API · ແນວຄວາມຄິດໂຄງການ | LoopSpring International" />
+  <meta property="og:description" content="ການອ້າງອີງການເຄື່ອນຍ້າຍ Strangler-fig ສະແດງໃຫ້ເຫັນວິທີການທີ່ monolith ສູງອາຍຸຖືກຫໍ່ຢູ່ຫລັງ APIs ຮຸ່ນແລະໄດ້ຮັບການປັບປຸງຄືນໃຫມ່." />
+  <meta property="og:url" content="https://loopspringinternational.com/lo/projects/legacylift-api-modernizer/" />
+  <meta property="og:image" content="https://loopspringinternational.com/assets/images/og/loopspring.png" />
+  <meta property="og:image:secure_url" content="https://loopspringinternational.com/assets/images/og/loopspring.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="LoopSpring International" />
+
+  
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LegacyLift · ການປັບປຸງ API · ແນວຄວາມຄິດໂຄງການ | LoopSpring International" />
+  <meta name="twitter:description" content="ການອ້າງອີງການເຄື່ອນຍ້າຍ Strangler-fig ສະແດງໃຫ້ເຫັນວິທີການທີ່ monolith ສູງອາຍຸຖືກຫໍ່ຢູ່ຫລັງ APIs ຮຸ່ນແລະໄດ້ຮັບການປັບປຸງຄືນໃຫມ່." />
+  <meta name="twitter:image" content="https://loopspringinternational.com/assets/images/og/loopspring.png" />
+  <meta name="twitter:image:alt" content="LoopSpring International" />
+
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=a1e35ce7c6" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=1acf9131da" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=19a563c56a" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=37b7b293cb" />
+  <link rel="manifest" href="/site.webmanifest?v=8e622b466b" />
+
+  
+
+
+
+  
+  <link rel="stylesheet" href="/assets/css/loopspring-theme.css?v=4138e18e53" />
+  <style>:root {
+    --font-display: 'Audiowide', 'Sora', sans-serif;
+    --font-heading: 'Sora', 'Inter', sans-serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-tech: 'Aldrich', 'Sora', sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }</style>
+
+  <script>document.documentElement.classList.add('ls-js-ready');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"LoopSpring International","legalName":"LoopSpring Technologies & Consultancy Pvt. Ltd.","url":"https://loopspringinternational.com/","description":"ສຳຫຼວດຊອບແວທີ່ກຳນົດເອງ, ການພັດທະນາເວັບ ແລະມືຖື, ບໍລິການຄລາວ ແລະລະບົບອັດຕະໂນມັດສຳລັບທີມງານສາກົນ. ປຽບທຽບຕົວຢ່າງໂຄງການແລະການຝຶກອົບຮົມ IT ຕົວຈິງ.","logo":"https://loopspringinternational.com/assets/images/logo/loopspring-symbol.png","email":"connect@loopspringinternational.com","telephone":"+918438264512","@id":"https://loopspringinternational.com/#organization","alternateName":["LoopSpring","Loop Spring International"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"LoopSpring International","url":"https://loopspringinternational.com/lo/","inLanguage":"lo","description":"ສຳຫຼວດຊອບແວທີ່ກຳນົດເອງ, ການພັດທະນາເວັບ ແລະມືຖື, ບໍລິການຄລາວ ແລະລະບົບອັດຕະໂນມັດສຳລັບທີມງານສາກົນ. ປຽບທຽບຕົວຢ່າງໂຄງການແລະການຝຶກອົບຮົມ IT ຕົວຈິງ.","@id":"https://loopspringinternational.com/lo/#website","publisher":{"@id":"https://loopspringinternational.com/#organization"},"alternateName":"LoopSpring"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ໜ້າຫຼັກ","item":"https://loopspringinternational.com/lo/"},{"@type":"ListItem","position":2,"name":"ໂຄງການ","item":"https://loopspringinternational.com/lo/projects/"},{"@type":"ListItem","position":3,"name":"LegacyLift · ການປັບປຸງ API","item":"https://loopspringinternational.com/lo/projects/legacylift-api-modernizer/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"LegacyLift · ການປັບປຸງ API · ແນວຄວາມຄິດໂຄງການ | LoopSpring International","description":"ການອ້າງອີງການເຄື່ອນຍ້າຍ Strangler-fig ສະແດງໃຫ້ເຫັນວິທີການທີ່ monolith ສູງອາຍຸຖືກຫໍ່ຢູ່ຫລັງ APIs ຮຸ່ນແລະໄດ້ຮັບການປັບປຸງຄືນໃຫມ່.","url":"https://loopspringinternational.com/lo/projects/legacylift-api-modernizer/","inLanguage":"lo","@id":"https://loopspringinternational.com/lo/projects/legacylift-api-modernizer/#webpage","isPartOf":{"@id":"https://loopspringinternational.com/lo/#website"}}</script>
+<noscript><style>.ls-loader{display:none!important}[data-reveal]{opacity:1!important;transform:none!important}.ls-lang-switcher:focus-within .ls-lang-panel,.ls-lang-switcher:hover .ls-lang-panel{opacity:1;visibility:visible;pointer-events:auto}</style></noscript>
+  
+  
+</head>
+<body class="ls-body">
+  <a class="skip-link" href="#main-content">ຂ້າມໄປຫາເນື້ອຫາຕົ້ນຕໍ</a>
+
+  
+  <div id="lsLoader" class="ls-loader" aria-hidden="true">
+    <img src="/assets/images/logo/loopspring-logo.png?v=22cb1c9638" alt="" width="162" height="40" class="ls-loader-logo" />
+    <div class="ls-loader-bar"></div>
+  </div>
+
+  
+
+  <div id="page" class="ls-site">
+    
+    <header class="ls-header" role="banner">
+      <div class="ls-header-inner">
+        <a href="/lo/" class="ls-logo-link" aria-label="LoopSpring International — ໜ້າຫຼັກ">
+          <img src="/assets/images/logo/loopspring-logo.png?v=22cb1c9638" alt="LoopSpring International" class="ls-logo-full" width="130" height="32" />
+          <img src="/assets/images/logo/loopspring-symbol.png?v=a0f4f59d23" alt="LoopSpring International" class="ls-logo-symbol" width="32" height="32" />
+        </a>
+
+        <nav class="ls-desktop-nav" aria-label="ການນໍາທາງຂັ້ນຕົ້ນ">
+          <ul class="ls-nav-list"><li class="ls-nav-item">
+        <a href="/lo/" class="ls-nav-link">ໜ້າຫຼັກ</a>
+      </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/lo/about/" class="ls-nav-link">ກ່ຽວກັບ</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="ກ່ຽວກັບເມນູຍ່ອຍ">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/lo/about/#overview" class="ls-submenu-link" role="menuitem">ພາບລວມຂອງບໍລິສັດ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/about/#who-we-are" class="ls-submenu-link" role="menuitem">ພວກເຮົາແມ່ນໃຜ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/about/#vision" class="ls-submenu-link" role="menuitem">ວິໄສທັດຂອງພວກເຮົາ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/about/#mission" class="ls-submenu-link" role="menuitem">ພາລະກິດຂອງພວກເຮົາ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/about/#approach" class="ls-submenu-link" role="menuitem">ວິທີການຂອງພວກເຮົາ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/about/#values" class="ls-submenu-link" role="menuitem">ຄຸນຄ່າຂອງພວກເຮົາ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/about/#why-loopspring" class="ls-submenu-link" role="menuitem">ເປັນຫຍັງ LoopSpring</a>
+      </li></ul>
+        </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/lo/services/" class="ls-nav-link">ການບໍລິການ</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="ເມນູຍ່ອຍການບໍລິການ">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/lo/services/" class="ls-submenu-link" role="menuitem">ບໍລິການທັງໝົດ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/services/custom-software-development/" class="ls-submenu-link" role="menuitem">ການພັດທະນາຊອບແວທີ່ກໍາຫນົດເອງ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/services/web-mobile-app-development/" class="ls-submenu-link" role="menuitem">ການພັດທະນາແອັບ ແລະເວັບ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/services/ui-ux-product-design/" class="ls-submenu-link" role="menuitem">UI/UX &amp; ການອອກແບບຜະລິດຕະພັນ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/services/api-system-integration/" class="ls-submenu-link" role="menuitem">API ແລະການເຊື່ອມໂຍງລະບົບ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/services/cloud-devops-infrastructure/" class="ls-submenu-link" role="menuitem">Cloud, DevOps ແລະໂຄງສ້າງພື້ນຖານ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/services/legacy-system-modernization/" class="ls-submenu-link" role="menuitem">ການປັບປຸງລະບົບມໍລະດົກ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/services/qa-automated-testing/" class="ls-submenu-link" role="menuitem">QA &amp; ການທົດສອບອັດຕະໂນມັດ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/services/ai-workflow-automation/" class="ls-submenu-link" role="menuitem">AI &amp; Workflow ອັດຕະໂນມັດ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/services/digital-marketing/" class="ls-submenu-link" role="menuitem">ການຕະຫຼາດດິຈິຕອນ</a>
+      </li><li class="ls-submenu-item ls-has-sub" role="none">
+          <div class="ls-submenu-row">
+            <a href="/lo/solutions/" class="ls-submenu-link" role="menuitem">ວິທີແກ້ໄຂທຸລະກິດ</a>
+            <button type="button" class="ls-sub-toggle" aria-expanded="false" aria-label="ວິທີແກ້ໄຂທຸລະກິດ">
+              <svg class="ls-icon ls-caret-side" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="9 6 15 12 9 18"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l2" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/lo/solutions/mvp-to-scale-launchpad/" class="ls-submenu-link" role="menuitem">ກ່ຽວກັບ launchpad mvp-to-scale</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/solutions/operations-workflow-automation/" class="ls-submenu-link" role="menuitem">ການດໍາເນີນງານ ແລະການເຮັດວຽກອັດຕະໂນມັດ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/solutions/multi-region-cross-border-platforms/" class="ls-submenu-link" role="menuitem">ຫຼາຍພາກພື້ນ &amp; ເວທີຂ້າມຊາຍແດນ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/solutions/legacy-rescue-stabilization/" class="ls-submenu-link" role="menuitem">ການປັບປຸງຊອບແວ</a>
+      </li></ul>
+        </li></ul>
+        </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/lo/projects/" class="ls-nav-link is-active" aria-current="page">ໂຄງການ</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="ເມນູຍ່ອຍໂຄງການ">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/lo/projects/" class="ls-submenu-link" role="menuitem">ໂຄງການທັງໝົດ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/projects/#featured" class="ls-submenu-link" role="menuitem">ແຜນຜັງທີ່ໂດດເດັ່ນ</a>
+      </li><li class="ls-submenu-item ls-has-sub" role="none">
+          <div class="ls-submenu-row">
+            <a href="/lo/industries/" class="ls-submenu-link" role="menuitem">ອຸດສາຫະກໍາ</a>
+            <button type="button" class="ls-sub-toggle" aria-expanded="false" aria-label="ອຸດສາຫະກໍາ">
+              <svg class="ls-icon ls-caret-side" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="9 6 15 12 9 18"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l2" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/lo/industries/logistics-supply-chain/" class="ls-submenu-link" role="menuitem">ການຂົນສົ່ງ ແລະລະບົບຕ່ອງໂສ້ການສະໜອງ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/industries/ecommerce-retail/" class="ls-submenu-link" role="menuitem">ອີຄອມເມີຊ &amp; ຂາຍຍ່ອຍ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/industries/healthcare-wellness/" class="ls-submenu-link" role="menuitem">ການດູແລສຸຂະພາບ &amp; ສຸຂະພາບ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/industries/finance-billing-systems/" class="ls-submenu-link" role="menuitem">ລະບົບການເງິນ ແລະໃບບິນ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/industries/real-estate-construction/" class="ls-submenu-link" role="menuitem">ອະສັງຫາລິມະຊັບ &amp; ການກໍ່ສ້າງ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/industries/education-edtech/" class="ls-submenu-link" role="menuitem">ການສຶກສາ &amp; EdTech</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/industries/hospitality-travel/" class="ls-submenu-link" role="menuitem">ການຕ້ອນຮັບ &amp; ການເດີນທາງ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/industries/saas-tech-startups/" class="ls-submenu-link" role="menuitem">saas &amp; ເຕັກໂນໂລຊີ startups</a>
+      </li></ul>
+        </li></ul>
+        </li><li class="ls-nav-item">
+        <a href="/lo/testimonials/" class="ls-nav-link">ຄຳເຫັນຂອງລູກຄ້າ</a>
+      </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/lo/expansion/" class="ls-nav-link">ການຂະຫຍາຍຕົວ</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="ເມນູຍ່ອຍຂະຫຍາຍ">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/lo/expansion/" class="ls-submenu-link" role="menuitem">ແຜນທີ່ເສັ້ນທາງທົ່ວໂລກ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/expansion/international-agencies/" class="ls-submenu-link" role="menuitem">ອົງການສາກົນ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/expansion/strategic-partnerships/" class="ls-submenu-link" role="menuitem">ຄູ່ຮ່ວມມືຍຸດທະສາດ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/careers/" class="ls-submenu-link" role="menuitem">ອາຊີບ</a>
+      </li></ul>
+        </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/lo/training-lab/" class="ls-nav-link">ຫ້ອງທົດລອງ</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="ເມນູຍ່ອຍຫ້ອງທົດລອງ">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/lo/training-lab/" class="ls-submenu-link" role="menuitem">ພາບລວມຂອງຫ້ອງທົດລອງ</a>
+      </li><li class="ls-submenu-item ls-has-sub" role="none">
+          <div class="ls-submenu-row">
+            <a href="/lo/training-lab/#tracks" class="ls-submenu-link" role="menuitem">ຫຼັກສູດຝຶກອົບຮົມ</a>
+            <button type="button" class="ls-sub-toggle" aria-expanded="false" aria-label="ຫຼັກສູດຝຶກອົບຮົມ">
+              <svg class="ls-icon ls-caret-side" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="9 6 15 12 9 18"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l2" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/lo/training-lab/full-stack-web-engineering/" class="ls-submenu-link" role="menuitem">ວິສະວະກໍາເວັບເຕັມ stack</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/training-lab/mobile-app-development/" class="ls-submenu-link" role="menuitem">ການພັດທະນາແອັບຯມືຖື</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/training-lab/backend-apis-database-architecture/" class="ls-submenu-link" role="menuitem">ການຈັດການຂໍ້ມູນ ແລະການເຊື່ອມໂຍງ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/training-lab/ui-ux-product-systems/" class="ls-submenu-link" role="menuitem">UI/UX ແລະລະບົບຜະລິດຕະພັນ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/training-lab/qa-testing-automation/" class="ls-submenu-link" role="menuitem">QA, ການທົດສອບ &amp; ອັດຕະໂນມັດ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/training-lab/ai-workflow-automation/" class="ls-submenu-link" role="menuitem">ຫຼັກສູດການເຮັດວຽກອັດຕະໂນມັດດ້ວຍ AI</a>
+      </li></ul>
+        </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/training-lab/#journey" class="ls-submenu-link" role="menuitem">ການເດີນທາງການຮຽນຮູ້</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/training-lab/#apply" class="ls-submenu-link" role="menuitem">ແອັບພລິເຄຊັນກຸ່ມ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/lo/training-lab/#faqs" class="ls-submenu-link" role="menuitem">ຄໍາຖາມທີ່ຖາມເລື້ອຍໆ</a>
+      </li></ul>
+        </li></ul>
+        </nav>
+
+        <div class="ls-header-right">
+          
+  <div class="ls-lang-switcher" data-lang-switcher>
+    <button type="button" class="ls-lang-trigger" data-lang-toggle aria-expanded="false" aria-labelledby="ls-current-lang ls-lang-title">
+      <span id="ls-lang-title" class="ls-visually-hidden">ພາສາ</span>
+      <span id="ls-current-lang"><span class="ls-lang-code">LO</span><span class="ls-lang-trigger-name"><span class="ls-lang-native">ລາວ</span></span></span>
+      <svg class="ls-icon ls-lang-caret" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="ls-lang-panel" data-lang-panel role="region" aria-label="ພາສາ">
+      <div class="ls-lang-search-wrap">
+        <span class="ls-lang-search-icon"><svg class="ls-icon " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg></span>
+        <input type="search" class="ls-lang-search" data-lang-search placeholder="ຊອກຫາພາສາ..." aria-label="ຊອກຫາພາສາ...">
+      </div>
+      <div class="ls-lang-list"><a href="/en/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="en" data-lang-haystack="English English en Latin">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">English</span>
+          <span class="ls-lang-sub">English · EN</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/ar/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="ar" data-lang-haystack="Arabic العربية ar Arabic">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">العربية</span>
+          <span class="ls-lang-sub">Arabic · AR</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/es/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="es" data-lang-haystack="Spanish Español es Latin">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Español</span>
+          <span class="ls-lang-sub">Spanish · ES</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/pt/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="pt" data-lang-haystack="Portuguese português pt Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">português</span>
+          <span class="ls-lang-sub">Portuguese · PT</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/fr/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="fr" data-lang-haystack="French Français fr Latin">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Français</span>
+          <span class="ls-lang-sub">French · FR</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/tr/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="tr" data-lang-haystack="Turkish Türkçe tr Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Türkçe</span>
+          <span class="ls-lang-sub">Turkish · TR</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/ms/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="ms" data-lang-haystack="Malay Melayu ms Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Melayu</span>
+          <span class="ls-lang-sub">Malay · MS</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/lt/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="lt" data-lang-haystack="Lithuanian lietuvių lt Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">lietuvių</span>
+          <span class="ls-lang-sub">Lithuanian · LT</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/lv/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="lv" data-lang-haystack="Latvian latviešu lv Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">latviešu</span>
+          <span class="ls-lang-sub">Latvian · LV</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/id/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="id" data-lang-haystack="Indonesian Indonesia id Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Indonesia</span>
+          <span class="ls-lang-sub">Indonesian · ID</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/vi/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="vi" data-lang-haystack="Vietnamese Tiếng Việt vi Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Tiếng Việt</span>
+          <span class="ls-lang-sub">Vietnamese · VI</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/th/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="th" data-lang-haystack="Thai ไทย th Thai">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">ไทย</span>
+          <span class="ls-lang-sub">Thai · TH</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/fil/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="fil" data-lang-haystack="Filipino Filipino fil Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Filipino</span>
+          <span class="ls-lang-sub">Filipino · FIL</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/si/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="si" data-lang-haystack="Sinhala සිංහල si Sinh">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">සිංහල</span>
+          <span class="ls-lang-sub">Sinhala · SI</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/km/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="km" data-lang-haystack="Khmer ខ្មែរ km Khmr">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">ខ្មែរ</span>
+          <span class="ls-lang-sub">Khmer · KM</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/lo/projects/legacylift-api-modernizer/" class="ls-lang-option is-active" data-lang-item data-lang-code="lo" data-lang-haystack="Lao ລາວ lo Laoo" aria-current="true">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">ລາວ</span>
+          <span class="ls-lang-sub">Lao · LO</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-current">ເຄື່ອນໄຫວ</span></a><a href="/mn/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="mn" data-lang-haystack="Mongolian монгол mn Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">монгол</span>
+          <span class="ls-lang-sub">Mongolian · MN</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/kk/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="kk" data-lang-haystack="Kazakh қазақ тілі kk Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">қазақ тілі</span>
+          <span class="ls-lang-sub">Kazakh · KK</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/uz/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="uz" data-lang-haystack="Uzbek o‘zbek uz Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">o‘zbek</span>
+          <span class="ls-lang-sub">Uzbek · UZ</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/ru/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="ru" data-lang-haystack="Russian русский ru Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">русский</span>
+          <span class="ls-lang-sub">Russian · RU</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/ky/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="ky" data-lang-haystack="Kyrgyz кыргызча ky Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">кыргызча</span>
+          <span class="ls-lang-sub">Kyrgyz · KY</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/ro/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="ro" data-lang-haystack="Romanian română ro Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">română</span>
+          <span class="ls-lang-sub">Romanian · RO</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/bg/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="bg" data-lang-haystack="Bulgarian български bg Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">български</span>
+          <span class="ls-lang-sub">Bulgarian · BG</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/sr/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="sr" data-lang-haystack="Serbian српски sr Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">српски</span>
+          <span class="ls-lang-sub">Serbian · SR</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/bs/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="bs" data-lang-haystack="Bosnian bosanski bs Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">bosanski</span>
+          <span class="ls-lang-sub">Bosnian · BS</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/sq/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="sq" data-lang-haystack="Albanian shqip sq Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">shqip</span>
+          <span class="ls-lang-sub">Albanian · SQ</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/mk/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="mk" data-lang-haystack="Macedonian македонски mk Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">македонски</span>
+          <span class="ls-lang-sub">Macedonian · MK</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/ka/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="ka" data-lang-haystack="Georgian ქართული ka Geor">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">ქართული</span>
+          <span class="ls-lang-sub">Georgian · KA</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/hy/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="hy" data-lang-haystack="Armenian հայերեն hy Armn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">հայերեն</span>
+          <span class="ls-lang-sub">Armenian · HY</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/az/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="az" data-lang-haystack="Azerbaijani azərbaycan az Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">azərbaycan</span>
+          <span class="ls-lang-sub">Azerbaijani · AZ</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/sw/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="sw" data-lang-haystack="Swahili Kiswahili sw Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Kiswahili</span>
+          <span class="ls-lang-sub">Swahili · SW</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/am/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="am" data-lang-haystack="Amharic አማርኛ am Ethi">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">አማርኛ</span>
+          <span class="ls-lang-sub">Amharic · AM</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a><a href="/nl/projects/legacylift-api-modernizer/" class="ls-lang-option" data-lang-item data-lang-code="nl" data-lang-haystack="Dutch Nederlands nl Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Nederlands</span>
+          <span class="ls-lang-sub">Dutch · NL</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">ເບິ່ງຕົວຢ່າງ</span></a></div>
+      <div class="ls-lang-foot">ສະຫຼັບພາສາເພື່ອອ່ານໜ້ານີ້. ການແປທີ່ຖືກໝາຍວ່າເປັນຕົວຢ່າງແມ່ນກຳລັງກວດສອບຢູ່.</div>
+    </div>
+  </div>
+          <button type="button" class="ls-hamburger" data-mb-open aria-expanded="false" aria-controls="lsMobileDrawer" aria-label="ເມນູ">
+            <svg class="ls-icon " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="ls-main">
+      
+  <section class="ls-hero">
+    <div class="ls-hero-grid-pattern" aria-hidden="true"></div>
+    <div class="ls-container ls-hero-inner is-compact">
+      <nav class="ls-breadcrumb" aria-label="ເຂົ້າໜົມປັງ">
+          <a href="/lo/">ໜ້າຫຼັກ</a><span aria-hidden="true">/</span><a href="/lo/projects/">ໂຄງການ</a><span aria-hidden="true">/</span><span aria-current="page" style="color:var(--ls-navy);font-weight:600;">LegacyLift · ການປັບປຸງ API</span>
+        </nav>
+      <div class="ls-hero-badge">PRJ-19 · ການເຊື່ອມໂຍງ API</div>
+      <h1 class="ls-hero-title">
+        <span class="ls-text-gradient">LegacyLift · ການປັບປຸງ API</span>
+        
+      </h1>
+      <div class="mb-3"><span class="ls-pill ls-pill-cyan">ແນວຄວາມຄິດໂຄງການ</span></div>
+      <p class="ls-hero-subtitle">ການອ້າງອີງການເຄື່ອນຍ້າຍ Strangler-fig ສະແດງໃຫ້ເຫັນວິທີການທີ່ monolith ສູງອາຍຸຖືກຫໍ່ຢູ່ຫລັງ APIs ຮຸ່ນແລະໄດ້ຮັບການປັບປຸງຄືນໃຫມ່.</p>
+      
+  
+    </div>
+  </section>
+            <section class="ls-section">
+              <div class="ls-container">
+                <div class="mb-5"><div class="ls-notice-bar"><strong>ແນວຄວາມຄິດໂຄງການ</strong> · ສຳຫຼວດເປົ້າໝາຍຂອງໂຄງການ ແລະ ປະໂຫຍດຕໍ່ທີມຂອງທ່ານ.</div><details class="ls-faq-item" style="margin-top:12px"><summary style="cursor:pointer;font-weight:600;padding:12px 0">ຄໍາຖາມທີ່ຖາມເລື້ອຍໆ · ແນວຄວາມຄິດໂຄງການ</summary><div class="ls-faq-body">ທັງ 20 ໂຄງການເປັນຕົວຢ່າງຊອບແວ ບໍ່ແມ່ນໂຄງການ ຫຼື ຜົນງານຈິງຂອງລູກຄ້າ.</div></details></div>
+
+                <div style="border-radius:var(--ls-radius-lg);overflow:hidden;border:1px solid var(--ls-border);margin-bottom:48px;max-height:460px;">
+                  <img width="1200" height="690" src="/assets/images/photos/legacylift-api-modernizer.webp" srcset="/assets/images/photos/legacylift-api-modernizer-sm.webp 640w, /assets/images/photos/legacylift-api-modernizer.webp 1200w" sizes="(max-width: 1240px) 100vw, 1200px" alt="LegacyLift · ການປັບປຸງ API — saas &amp; ເຕັກໂນໂລຊີ startups" decoding="async" fetchpriority="high" style="width:100%;height:100%;object-fit:cover;max-height:460px;display:block;" />
+                </div>
+
+                <div class="ls-cs-layout">
+                  <aside class="ls-cs-toc" aria-label="ພາກສ່ວນກໍລະນີສຶກສາ">
+                    <div class="ls-cs-toc-title">ເນື້ອໃນການສຶກສາກໍລະນີ</div>
+                    <ul>
+                      <li><a href="#cs-intro">A. ແນະນໍາ</a></li>
+                      <li><a href="#cs-background">B. ຄວາມເປັນມາຂອງໂຄງການ</a></li>
+                      <li><a href="#cs-challenges">C. ບູລິມະສິດ</a></li>
+                      <li><a href="#cs-objectives">D. ຈຸດປະສົງຂອງໂຄງການ</a></li>
+                      <li><a href="#cs-solution">E. ສໍາເລັດການແກ້ໄຂ</a></li>
+                      <li><a href="#cs-modules">F. ໂມດູນ &amp; ຄຸນສົມບັດ</a></li>
+                      <li><a href="#cs-workflows">g. ຂະບວນການເຮັດວຽກຂອງຜູ້ໃຊ້</a></li>
+                      <li><a href="#cs-roles">H. ບົດບາດ ແລະ ການອະນຸຍາດ</a></li>
+                      <li><a href="#cs-benefits">I. ຜົນປະໂຫຍດທາງທຸລະກິດ</a></li>
+                      <li><a href="#cs-usecases">J. ໃຊ້ກໍລະນີ</a></li>
+                      <li><a href="#cs-related">K. ຄວາມສາມາດທີ່ກ່ຽວຂ້ອງ</a></li>
+                      <li><a href="#cs-conclusion">L. ສະຫຼຸບ</a></li>
+                    </ul>
+                  </aside>
+
+                  <div>
+                    
+                    <section id="cs-intro" class="ls-cs-section">
+                      <div class="ls-cs-num">ພາກທີ ກ</div>
+                      <h2 class="ls-cs-heading">ການແນະນໍາໂຄງການ</h2>
+                      <p class="ls-cs-prose">LegacyLift Modernization Blueprint ສະແດງໃຫ້ເຫັນເຖິງຮູບແບບການຫັນປ່ຽນທີ່ສະຫງົບ, ເປັນຂັ້ນຕອນສໍາລັບການຍົກລະດັບຊອບແວທີ່ສູງອາຍຸທາງທຸລະກິດທີ່ມີຄວາມສໍາຄັນເທື່ອລະກ້າວ - ໂດຍບໍ່ມີການຢຸດເຊົາການດໍາເນີນການປະຈໍາວັນຫຼືມີຄວາມສ່ຽງຕໍ່ການຂຽນຄືນໃຫມ່ຢ່າງເຕັມທີ່.</p>
+                      <div class="ls-cs-facts">
+                        <div>
+                          <div class="ls-cs-fact-label">ຜູ້ໃຊ້ທີ່ຕັ້ງໃຈ</div>
+                          <div class="ls-cs-fact-value">ຜູ້​ອໍາ​ນວຍ​ການ​ປະ​ຕິ​ບັດ​ການ​, ຜູ້​ມີ​ສ່ວນ​ຮ່ວມ​ທຸ​ລະ​ກິດ​, ຜູ້​ນໍາ​ຜະ​ລິດ​ຕະ​ພັນ​, ແລະ​ທີມ​ງານ​ການ​ຄຸ້ມ​ຄອງ​ການ​ປ່ຽນ​ແປງ​.</div>
+                        </div>
+                        <div>
+                          <div class="ls-cs-fact-label">ຈຸດປະສົງທາງທຸລະກິດ</div>
+                          <div class="ls-cs-fact-value">ຄວາມສ່ຽງດ້ານການດໍາເນີນງານຕ່ໍາໃນເວລາທີ່ການກິນເບັ້ຍບໍານານທີ່ອ່ອນເພຍ, ໂມດູນຊໍແວຜູ້ສູງອາຍຸໃນຂະນະທີ່ຮັກສາກົດລະບຽບທຸລະກິດທີ່ພິສູດແລະຄວາມຕໍ່ເນື່ອງຂອງພະນັກງານ.</div>
+                        </div>
+                        <div>
+                          <div class="ls-cs-fact-label">ການສະໜັບສະໜູນການເຕີບໂຕຂອງທຸລະກິດ</div>
+                          <div class="ls-cs-fact-value">ການທົດແທນຊອບແວໄລຍະ, ການຢັ້ງຢືນຂະຫນານ, ຄວາມຕໍ່ເນື່ອງຂອງການດໍາເນີນງານ, ແລະຄວາມພ້ອມຂອງ rollback ຄວບຄຸມ.</div>
+                        </div>
+                      </div>
+                    </section>
+
+                    
+                    <section id="cs-background" class="ls-cs-section">
+                      <div class="ls-cs-num">ໝວດ B</div>
+                      <h2 class="ls-cs-heading">ຄວາມເປັນມາຂອງໂຄງການ</h2>
+                      <p class="ls-cs-prose">ຄວາມສ່ຽງດ້ານການດໍາເນີນງານຕ່ໍາໃນເວລາທີ່ການກິນເບັ້ຍບໍານານທີ່ອ່ອນເພຍ, ໂມດູນຊໍແວຜູ້ສູງອາຍຸໃນຂະນະທີ່ຮັກສາກົດລະບຽບທຸລະກິດທີ່ພິສູດແລະຄວາມຕໍ່ເນື່ອງຂອງພະນັກງານ.</p>
+                    </section>
+
+                    
+                    <section id="cs-challenges" class="ls-cs-section">
+                      <div class="ls-cs-num">ພາກທີ C</div>
+                      <h2 class="ls-cs-heading">ບູລິມະສິດ</h2>
+                      <div class="ls-cs-challenge-list">
+                        <div class="ls-cs-challenge-item">
+                              <h3>ຈຸດປະສົງຂອງໂຄງການ</h3>
+                              <p>ການຫັນປ່ຽນຂະບວນການເຮັດວຽກທີ່ມີແຮງກົດດັນສູງເພີ່ມຂຶ້ນເທື່ອລະຄວາມສາມາດ.</p>
+                            </div><div class="ls-cs-challenge-item">
+                              <h3>ການເດີນທາງຂອງຜູ້ໃຊ້ &amp; ຂະບວນການເຮັດວຽກ</h3>
+                              <p>ການເຮັດໃຫ້ທັນສະໄໝໂມດູນດຽວ</p>
+                            </div><div class="ls-cs-challenge-item">
+                              <h3>ຜົນປະໂຫຍດທາງທຸລະກິດ</h3>
+                              <p>ການຫັນປ່ຽນທີ່ສະຫງົບລົງຢ່າງຫຼວງຫຼາຍໂດຍບໍ່ມີການຢຸດການດໍາເນີນທຸລະກິດສົດໆ.</p>
+                            </div><div class="ls-cs-challenge-item">
+                              <h3>ກໍລະນີການນໍາໃຊ້ຕົວຈິງ</h3>
+                              <p>ທຸລະກິດທີ່ຕັ້ງຂຶ້ນໃຫ້ທັນສະ ໄໝ ເພື່ອສັ່ງໃຫ້ຜູ້ສູງອາຍຸ, ໃບບິນ, ຫຼືຊອບແວການຈັດສົ່ງ.</p>
+                            </div>
+                      </div>
+                    </section>
+
+                    
+                    <section id="cs-objectives" class="ls-cs-section">
+                      <div class="ls-cs-num">ພາກ D</div>
+                      <h2 class="ls-cs-heading">ຈຸດປະສົງຂອງໂຄງການ</h2>
+                      <ul class="ls-check-list">
+                        <li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><span>ການຫັນປ່ຽນຂະບວນການເຮັດວຽກທີ່ມີແຮງກົດດັນສູງເພີ່ມຂຶ້ນເທື່ອລະຄວາມສາມາດ.</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><span>ກວດສອບຄວາມສະເໝີພາບຂ້າງຄຽງລະຫວ່າງຜົນໄດ້ຮັບທີ່ເປັນມໍລະດົກ ແລະໂມດູນທີ່ທັນສະໄໝກ່ອນທີ່ຈະປ່ຽນພະນັກງານ.</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><span>ຮັກສາສະວິດສຳຮອງທີ່ຊັດເຈນຕະຫຼອດທຸກໄລຍະການເປີດຕົວ.</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><span>ຮັກສາການດໍາເນີນທຸລະກິດປະຈໍາວັນຢ່າງບໍ່ຕິດຂັດໃນລະຫວ່າງການປ່ຽນແປງ.</span></li>
+                      </ul>
+                    </section>
+
+                    
+                    <section id="cs-solution" class="ls-cs-section">
+                      <div class="ls-cs-num">ພາກທີ E</div>
+                      <h2 class="ls-cs-heading">ສໍາເລັດຄໍາອະທິບາຍການແກ້ໄຂ</h2>
+                      <p class="ls-cs-prose">LegacyLift ນໍາໃຊ້ການຫັນປ່ຽນໄລຍະທີ່ມີລະບຽບວິໄນ: ທໍາອິດເອກະສານຂະບວນການເຮັດວຽກແລະການກວດສອບຊາຍແດນ, ຫຼັງຈາກນັ້ນດໍາເນີນການໂມດູນທີ່ທັນສະໄຫມຄຽງຄູ່ກັບພຶດຕິກໍາທີ່ມີຢູ່ແລ້ວສໍາລັບການປຽບທຽບຂ້າງຄຽງ. ພຽງແຕ່ຫຼັງຈາກພາກສ່ວນກ່ຽວຂ້ອງຢືນຢັນຄວາມສະເຫມີພາບຂອງການຈະລາຈອນສົດຈະຄ່ອຍໆ - ດ້ວຍການກຽມພ້ອມທີ່ຈະກັບຄືນມາຢ່າງຈະແຈ້ງຈົນກ່ວາຄວາມຫມັ້ນຄົງໄດ້ຖືກສ້າງຕັ້ງຂຶ້ນ.</p>
+                    </section>
+
+                    
+                    <section id="cs-modules" class="ls-cs-section">
+                      <div class="ls-cs-num">ພາກ F</div>
+                      <h2 class="ls-cs-heading">ໂມດູນລາຍລະອຽດ &amp; ຄຸນສົມບັດ</h2>
+                      <div>
+                        <article class="ls-cs-module">
+                              <div class="font-mono-meta" style="color:var(--ls-blue-dark);font-weight:600;padding-top:4px;">MOD 01</div>
+                              <div>
+                                <h3 style="font-size:1.18rem;font-weight:600;margin-bottom:6px;">ບັນຊີລາຍການກວດສອບຄວາມສະເໝີພາບຂອງພຶດຕິກໍາ</h3>
+                                <p style="font-size:15px;color:var(--ls-navy);margin-bottom:8px;"><strong>ຈຸດປະສົງ:</strong> ຈັບແລະຢືນຢັນກົດລະບຽບທຸລະກິດທີ່ສໍາຄັນກ່ອນທີ່ຈະຍ້າຍໂມດູນ.</p>
+                                <p style="font-size:14.8px;line-height:1.68;color:var(--ls-muted);margin:0;">ລາຍຊື່ສະຖານະການທີ່ສໍາຄັນປຽບທຽບຜົນໄດ້ຮັບທີ່ເປັນມໍລະດົກຕໍ່ກັບພຶດຕິກໍາທີ່ທັນສະໄຫມໂດຍຂ້າງ.</p>
+                                <div class="ls-cs-module-meta">
+                                  <div><strong>ໃຜໃຊ້ມັນ:</strong> ຜູ້ນໍາຜະລິດຕະພັນແລະນັກທົບທວນ QA ທຸລະກິດ.</div>
+                                  <div><strong>ເຊື່ອມ​ຕໍ່​ກັບ​:</strong> ປະຕູແຕ່ລະໄລຍະກ່ອນການຕັດສົດ.</div>
+                                  <div style="grid-column:1 / -1;"><strong>ມູນຄ່າທຸລະກິດ:</strong> ປ້ອງກັນກໍລະນີແຂບທີ່ລືມຈາກການທໍາລາຍການດໍາເນີນງານປະຈໍາວັນ.</div>
+                                </div>
+                              </div>
+                            </article><article class="ls-cs-module">
+                              <div class="font-mono-meta" style="color:var(--ls-blue-dark);font-weight:600;padding-top:4px;">MOD 02</div>
+                              <div>
+                                <h3 style="font-size:1.18rem;font-weight:600;margin-bottom:6px;">ການຄວບຄຸມເສັ້ນທາງໄລຍະ</h3>
+                                <p style="font-size:15px;color:var(--ls-navy);margin-bottom:8px;"><strong>ຈຸດປະສົງ:</strong> ຍ້າຍທີມທີ່ເລືອກ ຫຼືເຮັດໜ້າທີ່ເພີ່ມຂຶ້ນ.</p>
+                                <p style="font-size:14.8px;line-height:1.68;color:var(--ls-muted);margin:0;">ຊີ້ທິດທາງຂັ້ນຕອນການເຮັດວຽກທີ່ເລືອກໄປສູ່ໂມດູນທີ່ທັນສະໄໝ ໃນຂະນະທີ່ພື້ນທີ່ທີ່ບໍ່ຖືກແຕະຕ້ອງເຮັດວຽກຢ່າງຄ່ອງແຄ້ວ.</p>
+                                <div class="ls-cs-module-meta">
+                                  <div><strong>ໃຜໃຊ້ມັນ:</strong> ຜູ້ບໍລິຫານການດໍາເນີນງານ.</div>
+                                  <div><strong>ເຊື່ອມ​ຕໍ່​ກັບ​:</strong> ຈັບຄູ່ໂດຍກົງກັບການຄວບຄຸມ Rollback Runbook.</div>
+                                  <div style="grid-column:1 / -1;"><strong>ມູນຄ່າທຸລະກິດ:</strong> ແທນທີ່ການຕັດເງິນທ້າຍອາທິດທີ່ມີສະເຕກສູງດ້ວຍການເປີດຕົວເທື່ອລະກ້າວທີ່ສະຫງົບ.</div>
+                                </div>
+                              </div>
+                            </article><article class="ls-cs-module">
+                              <div class="font-mono-meta" style="color:var(--ls-blue-dark);font-weight:600;padding-top:4px;">MOD 03</div>
+                              <div>
+                                <h3 style="font-size:1.18rem;font-weight:600;margin-bottom:6px;">ບັນທຶກການປຽບທຽບດ້ານຂ້າງ</h3>
+                                <p style="font-size:15px;color:var(--ls-navy);margin-bottom:8px;"><strong>ຈຸດປະສົງ:</strong> ຢືນຢັນຄວາມຖືກຕ້ອງຢ່າງງຽບໆກ່ອນທີ່ຈະປ່ຽນເຕັມຮູບແບບ.</p>
+                                <p style="font-size:14.8px;line-height:1.68;color:var(--ls-muted);margin:0;">ເນັ້ນໃຫ້ເຫັນຄວາມແຕກຕ່າງລະຫວ່າງຜົນຜະລິດເກົ່າ ແລະ ໃໝ່ເພື່ອທົບທວນຄືນກ່ອນ.</p>
+                                <div class="ls-cs-module-meta">
+                                  <div><strong>ໃຜໃຊ້ມັນ:</strong> ນັກວິເຄາະການດໍາເນີນງານແລະຜູ້ນໍາ.</div>
+                                  <div><strong>ເຊື່ອມ​ຕໍ່​ກັບ​:</strong> Feeds Parity Checklist-off.</div>
+                                  <div style="grid-column:1 / -1;"><strong>ມູນຄ່າທຸລະກິດ:</strong> ສ້າງຄວາມໝັ້ນໃຈຂອງຜູ້ມີສ່ວນກ່ຽວຂ້ອງຢ່າງແທ້ຈິງທີ່ສະຫນັບສະຫນູນໂດຍຫຼັກຖານ.</div>
+                                </div>
+                              </div>
+                            </article><article class="ls-cs-module">
+                              <div class="font-mono-meta" style="color:var(--ls-blue-dark);font-weight:600;padding-top:4px;">MOD 04</div>
+                              <div>
+                                <h3 style="font-size:1.18rem;font-weight:600;margin-bottom:6px;">ປື້ມບັນທຶກການກັບຄືນ</h3>
+                                <p style="font-size:15px;color:var(--ls-navy);margin-bottom:8px;"><strong>ຈຸດປະສົງ:</strong> ຮັບປະກັນການຟື້ນຕົວທີ່ປອດໄພ, ສະຫງົບຖ້າບັນຫາທີ່ບໍ່ຄາດຄິດເກີດຂື້ນ.</p>
+                                <p style="font-size:14.8px;line-height:1.68;color:var(--ls-muted);margin:0;">ເອກະສານຕາມເງື່ອນໄຂຂັ້ນຕອນໂດຍຂັ້ນຕອນທີ່ແນ່ນອນ ແລະການຄວບຄຸມການສະຫຼັບກັບຄືນສຳລັບທຸກຂັ້ນຕອນການເປີດຕົວ.</p>
+                                <div class="ls-cs-module-meta">
+                                  <div><strong>ໃຜໃຊ້ມັນ:</strong> ປ່ອຍຜູ້ປະສານງານ.</div>
+                                  <div><strong>ເຊື່ອມ​ຕໍ່​ກັບ​:</strong> ເຊື່ອມຕໍ່ກັບການຄວບຄຸມເສັ້ນທາງໄລຍະ.</div>
+                                  <div style="grid-column:1 / -1;"><strong>ມູນຄ່າທຸລະກິດ:</strong> ກໍາຈັດຄວາມຢ້ານກົວຂອງຄວາມຜິດພາດການເປີດຕົວທີ່ບໍ່ສາມາດປ່ຽນແປງໄດ້.</div>
+                                </div>
+                              </div>
+                            </article>
+                      </div>
+                    </section>
+
+                    
+                    <section id="cs-workflows" class="ls-cs-section">
+                      <div class="ls-cs-num">ໝວດ G</div>
+                      <h2 class="ls-cs-heading">ການເດີນທາງຂອງຜູ້ໃຊ້ &amp; ຂະບວນການເຮັດວຽກ</h2>
+                      <div class="ls-cs-workflow">
+                            <h3>ການເຮັດໃຫ້ທັນສະໄໝໂມດູນດຽວ</h3>
+                            <ol><li>ແຜນທີ່ກົດລະບຽບໃນປະຈຸບັນແລະເກັບກໍາກໍລະນີການປຽບທຽບພື້ນຖານ.</li><li>ດໍາເນີນການຂັ້ນຕອນການເຮັດວຽກທີ່ທັນສະໄຫມໃນການກວດສອບເງົາຂະຫນານ.</li><li>ຢືນຢັນຄວາມສະເໝີພາບກັບຜູ້ມີສ່ວນກ່ຽວຂ້ອງ, ປ່ຽນເທື່ອລະກ້າວ, ແລະເຊົາໜ້າຈໍເກົ່າຢ່າງສະອາດ.</li></ol>
+                          </div>
+                    </section>
+
+                    
+                    <section id="cs-roles" class="ls-cs-section">
+                      <div class="ls-cs-num">ພາກທີ H</div>
+                      <h2 class="ls-cs-heading">ບົດບາດຂອງຜູ້ໃຊ້ແລະການອະນຸຍາດ</h2>
+                      <div style="overflow-x:auto;">
+                        <table class="ls-cs-roles">
+                          <thead>
+                            <tr>
+                              <th>ບົດບາດ</th>
+                              <th>ຄວາມຮັບຜິດຊອບ &amp; ການເຂົ້າເຖິງທີ່ມີຢູ່</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                                  <td style="font-weight:600;color:var(--ls-navy);white-space:nowrap;">ຜູ້ຖືຫຸ້ນທຸລະກິດ</td>
+                                  <td style="color:var(--ls-muted);">ຢືນ​ຢັນ​ຜົນ​ໄດ້​ຮັບ​ຄວາມ​ເທົ່າ​ທຽມ​ກັນ​ແລະ​ອະ​ນຸ​ຍາດ​ໃຫ້​ຈຸດ​ຫມາຍ​ປາຍ​ທາງ​ການ​ນໍາ​ໃຊ້​ກ້າວ​ຫນ້າ​.</td>
+                                </tr><tr>
+                                  <td style="font-weight:600;color:var(--ls-navy);white-space:nowrap;">ຜູ້ປະສານງານການປະຕິບັດງານ</td>
+                                  <td style="color:var(--ls-muted);">ຕິດຕາມຄໍາຕິຊົມຂອງຜູ້ໃຊ້, ຕາຕະລາງໄລຍະ, ແລະຄວາມພ້ອມຂອງ rollback.</td>
+                                </tr><tr>
+                                  <td style="font-weight:600;color:var(--ls-navy);white-space:nowrap;">ຜູ້ກວດສອບຄຸນນະພາບ</td>
+                                  <td style="color:var(--ls-muted);">ກວດສອບຄວາມສະເໝີພາບຂອງສະຖານະການ ແລະເອກະສານທີ່ແກ້ໄຂແລ້ວ.</td>
+                                </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+
+                    
+                    <section id="cs-benefits" class="ls-cs-section">
+                      <div class="ls-cs-num">ພາກທີ I</div>
+                      <h2 class="ls-cs-heading">ຜົນປະໂຫຍດທາງທຸລະກິດ</h2>
+                      <ul class="ls-check-list">
+                        <li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="5 12.5 9.5 17 19 7"/></svg><span>ການຫັນປ່ຽນທີ່ສະຫງົບລົງຢ່າງຫຼວງຫຼາຍໂດຍບໍ່ມີການຢຸດການດໍາເນີນທຸລະກິດສົດໆ.</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="5 12.5 9.5 17 19 7"/></svg><span>ກົດລະບຽບທຸລະກິດສະຖາບັນທີ່ຮັກສາໄວ້ໄດ້ຖືກຄົ້ນພົບໃນຕອນຕົ້ນໂດຍຜ່ານການປຽບທຽບ.</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="5 12.5 9.5 17 19 7"/></svg><span>ຄວາມ​ໝັ້ນ​ໃຈ​ຂອງ​ຜູ້​ມີ​ສ່ວນ​ຮ່ວມ​ທີ່​ຈະ​ແຈ້ງ​ໄດ້​ສ້າງ​ຂຶ້ນ​ເປັນ​ໄລ​ຍະ​ແຕ່​ລະ​ໄລ​ຍະ.</span></li>
+                      </ul>
+                    </section>
+
+                    
+                    <section id="cs-usecases" class="ls-cs-section">
+                      <div class="ls-cs-num">ພາກ J</div>
+                      <h2 class="ls-cs-heading">ກໍລະນີການນໍາໃຊ້ຕົວຈິງ</h2>
+                      <ul class="ls-check-list">
+                        <li><svg class="ls-icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg><span>ທຸລະກິດທີ່ຕັ້ງຂຶ້ນໃຫ້ທັນສະ ໄໝ ເພື່ອສັ່ງໃຫ້ຜູ້ສູງອາຍຸ, ໃບບິນ, ຫຼືຊອບແວການຈັດສົ່ງ.</span></li><li><svg class="ls-icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg><span>ອົງການຈັດຕັ້ງທີ່ລວມເອົາປະຕູພາຍໃນແບບເກົ່າທີ່ຖືກຕັດເຊື່ອມຕໍ່ຫຼາຍອັນ.</span></li>
+                      </ul>
+                    </section>
+
+                    
+                    <section id="cs-related" class="ls-cs-section">
+                      <div class="ls-cs-num">ໝວດ K</div>
+                      <h2 class="ls-cs-heading">ຄວາມສາມາດທີ່ກ່ຽວຂ້ອງ LoopSpring</h2>
+                      <div class="d-flex flex-wrap gap-2 mb-3">
+                        <a href="/lo/industries/saas-tech-startups/" class="ls-pill ls-pill-teal" style="text-decoration:none;">saas &amp; ເຕັກໂນໂລຊີ startups</a>
+                        <a href="/lo/services/api-system-integration/" class="ls-pill ls-pill-cyan" style="text-decoration:none;">API ແລະການເຊື່ອມໂຍງລະບົບ</a><a href="/lo/services/cloud-devops-infrastructure/" class="ls-pill ls-pill-cyan" style="text-decoration:none;">Cloud, DevOps ແລະໂຄງສ້າງພື້ນຖານ</a><a href="/lo/services/legacy-system-modernization/" class="ls-pill ls-pill-cyan" style="text-decoration:none;">ການປັບປຸງລະບົບມໍລະດົກ</a>
+                      </div>
+                      <p class="ls-cs-prose">ອົງການຈັດຕັ້ງທີ່ພິຈາລະນາຂະບວນການເຮັດວຽກທີ່ຄ້າຍຄືກັນສາມາດຄົ້ນຫາວິທີການທີ່ຄວາມສາມາດເຫຼົ່ານີ້ປະສົມປະສານພາຍໃຕ້ການມີສ່ວນພົວພັນດ້ານວິສະວະກໍາໄລຍະດຽວ.</p>
+                    </section>
+
+                    
+                    <section id="cs-conclusion" class="ls-cs-section">
+                      <div class="ls-cs-conclusion">
+                        <div class="ls-cs-num">ໝວດ L</div>
+                        <h2 class="ls-cs-heading" style="margin-bottom:10px;">ສະຫຼຸບໂຄງການ</h2>
+                        <p class="ls-cs-prose" style="color:var(--ls-navy);margin-bottom:20px;">LegacyLift ສະແດງໃຫ້ເຫັນວ່າຄວາມທັນສະ ໄໝ ບໍ່ຮຽກຮ້ອງໃຫ້ມີການຫຼີ້ນການພະນັນຂອງທຸລະກິດທັງ ໝົດ - ໄລຍະທີ່ມີລະບຽບວິໄນ, ການກວດສອບໄດ້ປົກປ້ອງຄວາມຕໍ່ເນື່ອງໃນຂະນະທີ່ເປີດພື້ນທີ່ສໍາລັບການເຕີບໂຕໃນອະນາຄົດ.</p>
+                        <a href="/lo/contact/" class="ls-btn-primary">ຕິດຕໍ່</a>
+                      </div>
+
+                      <div class="ls-cs-related-nav">
+                        <a href="/lo/projects/docpilot-support-copilot/" class="ls-cs-related-link">
+                          <span class="font-mono-meta" style="color:var(--ls-teal-dark);font-size:11px;">← ແຜນຜັງທີ່ຜ່ານມາ</span>
+                          <span style="font-family:var(--font-heading);font-weight:600;color:var(--ls-navy);">DocPilot · ການຈັດປະເພດຄຳຮ້ອງຂໍຊ່ວຍເຫຼືອ</span>
+                        </a>
+                        <a href="/lo/projects/qualitygate-ci-automation/" class="ls-cs-related-link" style="text-align:end;">
+                          <span class="font-mono-meta" style="color:var(--ls-blue-dark);font-size:11px;">ແຜນຜັງຕໍ່ໄປ →</span>
+                          <span style="font-family:var(--font-heading);font-weight:600;color:var(--ls-navy);">QualityGate · ການທົດສອບຊອບແວອັດຕະໂນມັດ</span>
+                        </a>
+                      </div>
+                    </section>
+                  </div>
+                </div>
+              </div>
+            </section>
+    </main>
+
+    
+    <footer class="ls-footer" role="contentinfo">
+      <div class="ls-container">
+        <div class="ls-footer-top">
+          <div class="ls-footer-brand">
+            <a href="/lo/" class="ls-footer-logo" aria-label="LoopSpring International">
+              <img src="/assets/images/logo/loopspring-logo.png?v=22cb1c9638" alt="LoopSpring International" width="176" height="36" />
+            </a>
+            <div class="ls-footer-brand-rule" aria-hidden="true"></div>
+            <p class="ls-footer-desc">ພວກເຮົາພັດທະນາຊອບແວທີ່ຊ່ວຍໃຫ້ທີມຂອງທ່ານປັບປຸງຄຸນນະພາບການບໍລິການ ແລະ ເຂົ້າສູ່ຕະຫຼາດໃໝ່.</p>
+            <a class="ls-enquiry-email" dir="ltr" href="mailto:connect@loopspringinternational.com">connect@loopspringinternational.com</a>
+<a class="ls-enquiry-email" dir="ltr" href="tel:+918438264512">+91 84382 64512</a>
+            <p class="ls-footer-legal">LoopSpring Technologies &amp; Consultancy Pvt. Ltd.</p>
+          </div>
+
+          <div class="ls-footer-cols">
+            
+      <div class="ls-footer-col">
+        <h3 class="ls-footer-heading">ບໍລິສັດ</h3>
+        <ul class="ls-footer-list">
+          <li><a href="/lo/about/">ກ່ຽວກັບ</a></li><li><a href="/lo/services/">ການບໍລິການ</a></li><li><a href="/lo/projects/">ໂຄງການ</a></li><li><a href="/lo/expansion/">ການຂະຫຍາຍຕົວ</a></li><li><a href="/lo/training-lab/">ຫ້ອງທົດລອງ</a></li><li><a href="/lo/contact/">ຕິດຕໍ່</a></li>
+        </ul>
+      </div>
+      <div class="ls-footer-col">
+        <h3 class="ls-footer-heading">ການບໍລິການ</h3>
+        <ul class="ls-footer-list">
+          <li><a href="/lo/services/custom-software-development/">ການພັດທະນາຊອບແວທີ່ກໍາຫນົດເອງ</a></li><li><a href="/lo/services/web-mobile-app-development/">ການພັດທະນາແອັບ ແລະເວັບ</a></li><li><a href="/lo/services/ui-ux-product-design/">UI/UX &amp; ການອອກແບບຜະລິດຕະພັນ</a></li><li><a href="/lo/services/api-system-integration/">API ແລະການເຊື່ອມໂຍງລະບົບ</a></li><li><a href="/lo/services/cloud-devops-infrastructure/">Cloud, DevOps ແລະໂຄງສ້າງພື້ນຖານ</a></li><li><a href="/lo/services/legacy-system-modernization/">ການປັບປຸງລະບົບມໍລະດົກ</a></li><li><a href="/lo/services/qa-automated-testing/">QA &amp; ການທົດສອບອັດຕະໂນມັດ</a></li><li><a href="/lo/services/ai-workflow-automation/">AI &amp; Workflow ອັດຕະໂນມັດ</a></li><li><a href="/lo/services/digital-marketing/">ການຕະຫຼາດດິຈິຕອນ</a></li>
+        </ul>
+      </div>
+      <div class="ls-footer-col">
+        <h3 class="ls-footer-heading">ໂອກາດ</h3>
+        <ul class="ls-footer-list">
+          <li><a href="/lo/expansion/strategic-partnerships/">ຄູ່ຮ່ວມງານສາກົນ</a></li><li><a href="/lo/expansion/international-agencies/">ການນັດໝາຍຂອງອົງການ</a></li><li><a href="/lo/careers/">ອາຊີບ</a></li><li><a href="/lo/training-lab/">ໂອກາດການຝຶກອົບຮົມ</a></li>
+        </ul>
+      </div>
+            <div class="ls-footer-col">
+              <h3 class="ls-footer-heading">ເຊື່ອມຕໍ່</h3>
+              <div class="ls-social-row"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ls-footer-bottom">
+          <span>© 2026 LoopSpring International. ສະຫງວນລິຂະສິດທັງໝົດ.</span>
+          <button type="button" class="ls-footer-top-btn action-go-top">
+            <span>ກັບໄປເທິງ</span>
+            <svg class="ls-icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="6 11 12 5 18 11"/></svg>
+          </button>
+        </div>
+
+        <div class="ls-footer-watermark" aria-hidden="true">LOOPSPRING</div>
+      </div>
+    </footer>
+
+    
+    <div class="ls-mb-backdrop" data-mb-backdrop hidden></div>
+    <aside id="lsMobileDrawer" class="ls-mb-drawer" role="dialog" aria-modal="true" aria-label="ເມນູ" hidden>
+      <div class="ls-mb-head">
+        <a href="/lo/" class="ls-logo-link" aria-label="LoopSpring International">
+          <img src="/assets/images/logo/loopspring-symbol.png?v=a0f4f59d23" alt="LoopSpring International" width="30" height="30" style="height:30px;width:30px;object-fit:contain;" />
+        </a>
+        <button type="button" class="ls-mb-close" data-mb-close aria-label="ປິດ">
+          <svg class="ls-icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+          <span>ປິດ</span>
+        </button>
+      </div>
+      <nav class="ls-mb-body" aria-label="ການນໍາທາງມືຖື">
+        <ul class="ls-mb-list"><li class="ls-mb-item"><a href="/lo/" class="ls-mb-link">ໜ້າຫຼັກ</a></li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/lo/about/" class="ls-mb-link">ກ່ຽວກັບ</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-1" aria-expanded="false" aria-controls="mb-sec-1" aria-label="ກ່ຽວກັບ">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-1" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/lo/about/#overview" class="ls-mb-sublink">ພາບລວມຂອງບໍລິສັດ</a></li><li class="ls-mb-subitem"><a href="/lo/about/#who-we-are" class="ls-mb-sublink">ພວກເຮົາແມ່ນໃຜ</a></li><li class="ls-mb-subitem"><a href="/lo/about/#vision" class="ls-mb-sublink">ວິໄສທັດຂອງພວກເຮົາ</a></li><li class="ls-mb-subitem"><a href="/lo/about/#mission" class="ls-mb-sublink">ພາລະກິດຂອງພວກເຮົາ</a></li><li class="ls-mb-subitem"><a href="/lo/about/#approach" class="ls-mb-sublink">ວິທີການຂອງພວກເຮົາ</a></li><li class="ls-mb-subitem"><a href="/lo/about/#values" class="ls-mb-sublink">ຄຸນຄ່າຂອງພວກເຮົາ</a></li><li class="ls-mb-subitem"><a href="/lo/about/#why-loopspring" class="ls-mb-sublink">ເປັນຫຍັງ LoopSpring</a></li></ul>
+          </div>
+        </li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/lo/services/" class="ls-mb-link">ການບໍລິການ</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-2" aria-expanded="false" aria-controls="mb-sec-2" aria-label="ການບໍລິການ">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-2" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/lo/services/" class="ls-mb-sublink">ບໍລິການທັງໝົດ</a></li><li class="ls-mb-subitem"><a href="/lo/services/custom-software-development/" class="ls-mb-sublink">ການພັດທະນາຊອບແວທີ່ກໍາຫນົດເອງ</a></li><li class="ls-mb-subitem"><a href="/lo/services/web-mobile-app-development/" class="ls-mb-sublink">ການພັດທະນາແອັບ ແລະເວັບ</a></li><li class="ls-mb-subitem"><a href="/lo/services/ui-ux-product-design/" class="ls-mb-sublink">UI/UX &amp; ການອອກແບບຜະລິດຕະພັນ</a></li><li class="ls-mb-subitem"><a href="/lo/services/api-system-integration/" class="ls-mb-sublink">API ແລະການເຊື່ອມໂຍງລະບົບ</a></li><li class="ls-mb-subitem"><a href="/lo/services/cloud-devops-infrastructure/" class="ls-mb-sublink">Cloud, DevOps ແລະໂຄງສ້າງພື້ນຖານ</a></li><li class="ls-mb-subitem"><a href="/lo/services/legacy-system-modernization/" class="ls-mb-sublink">ການປັບປຸງລະບົບມໍລະດົກ</a></li><li class="ls-mb-subitem"><a href="/lo/services/qa-automated-testing/" class="ls-mb-sublink">QA &amp; ການທົດສອບອັດຕະໂນມັດ</a></li><li class="ls-mb-subitem"><a href="/lo/services/ai-workflow-automation/" class="ls-mb-sublink">AI &amp; Workflow ອັດຕະໂນມັດ</a></li><li class="ls-mb-subitem"><a href="/lo/services/digital-marketing/" class="ls-mb-sublink">ການຕະຫຼາດດິຈິຕອນ</a></li><li class="ls-mb-subitem">
+          <div class="ls-mb-subrow">
+            <a href="/lo/solutions/" class="ls-mb-sublink">ວິທີແກ້ໄຂທຸລະກິດ</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-2-10" aria-expanded="false" aria-controls="mb-sec-2-10" aria-label="ວິທີແກ້ໄຂທຸລະກິດ">
+              <svg class="ls-icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-2-10" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/lo/solutions/mvp-to-scale-launchpad/" class="ls-mb-sublink">ກ່ຽວກັບ launchpad mvp-to-scale</a></li><li class="ls-mb-subitem"><a href="/lo/solutions/operations-workflow-automation/" class="ls-mb-sublink">ການດໍາເນີນງານ ແລະການເຮັດວຽກອັດຕະໂນມັດ</a></li><li class="ls-mb-subitem"><a href="/lo/solutions/multi-region-cross-border-platforms/" class="ls-mb-sublink">ຫຼາຍພາກພື້ນ &amp; ເວທີຂ້າມຊາຍແດນ</a></li><li class="ls-mb-subitem"><a href="/lo/solutions/legacy-rescue-stabilization/" class="ls-mb-sublink">ການປັບປຸງຊອບແວ</a></li></ul>
+          </div>
+        </li></ul>
+          </div>
+        </li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/lo/projects/" class="ls-mb-link">ໂຄງການ</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-3" aria-expanded="false" aria-controls="mb-sec-3" aria-label="ໂຄງການ">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-3" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/lo/projects/" class="ls-mb-sublink">ໂຄງການທັງໝົດ</a></li><li class="ls-mb-subitem"><a href="/lo/projects/#featured" class="ls-mb-sublink">ແຜນຜັງທີ່ໂດດເດັ່ນ</a></li><li class="ls-mb-subitem">
+          <div class="ls-mb-subrow">
+            <a href="/lo/industries/" class="ls-mb-sublink">ອຸດສາຫະກໍາ</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-3-2" aria-expanded="false" aria-controls="mb-sec-3-2" aria-label="ອຸດສາຫະກໍາ">
+              <svg class="ls-icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-3-2" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/lo/industries/logistics-supply-chain/" class="ls-mb-sublink">ການຂົນສົ່ງ ແລະລະບົບຕ່ອງໂສ້ການສະໜອງ</a></li><li class="ls-mb-subitem"><a href="/lo/industries/ecommerce-retail/" class="ls-mb-sublink">ອີຄອມເມີຊ &amp; ຂາຍຍ່ອຍ</a></li><li class="ls-mb-subitem"><a href="/lo/industries/healthcare-wellness/" class="ls-mb-sublink">ການດູແລສຸຂະພາບ &amp; ສຸຂະພາບ</a></li><li class="ls-mb-subitem"><a href="/lo/industries/finance-billing-systems/" class="ls-mb-sublink">ລະບົບການເງິນ ແລະໃບບິນ</a></li><li class="ls-mb-subitem"><a href="/lo/industries/real-estate-construction/" class="ls-mb-sublink">ອະສັງຫາລິມະຊັບ &amp; ການກໍ່ສ້າງ</a></li><li class="ls-mb-subitem"><a href="/lo/industries/education-edtech/" class="ls-mb-sublink">ການສຶກສາ &amp; EdTech</a></li><li class="ls-mb-subitem"><a href="/lo/industries/hospitality-travel/" class="ls-mb-sublink">ການຕ້ອນຮັບ &amp; ການເດີນທາງ</a></li><li class="ls-mb-subitem"><a href="/lo/industries/saas-tech-startups/" class="ls-mb-sublink">saas &amp; ເຕັກໂນໂລຊີ startups</a></li></ul>
+          </div>
+        </li></ul>
+          </div>
+        </li><li class="ls-mb-item"><a href="/lo/testimonials/" class="ls-mb-link">ຄຳເຫັນຂອງລູກຄ້າ</a></li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/lo/expansion/" class="ls-mb-link">ການຂະຫຍາຍຕົວ</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-5" aria-expanded="false" aria-controls="mb-sec-5" aria-label="ການຂະຫຍາຍຕົວ">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-5" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/lo/expansion/" class="ls-mb-sublink">ແຜນທີ່ເສັ້ນທາງທົ່ວໂລກ</a></li><li class="ls-mb-subitem"><a href="/lo/expansion/international-agencies/" class="ls-mb-sublink">ອົງການສາກົນ</a></li><li class="ls-mb-subitem"><a href="/lo/expansion/strategic-partnerships/" class="ls-mb-sublink">ຄູ່ຮ່ວມມືຍຸດທະສາດ</a></li><li class="ls-mb-subitem"><a href="/lo/careers/" class="ls-mb-sublink">ອາຊີບ</a></li></ul>
+          </div>
+        </li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/lo/training-lab/" class="ls-mb-link">ຫ້ອງທົດລອງ</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-6" aria-expanded="false" aria-controls="mb-sec-6" aria-label="ຫ້ອງທົດລອງ">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-6" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/lo/training-lab/" class="ls-mb-sublink">ພາບລວມຂອງຫ້ອງທົດລອງ</a></li><li class="ls-mb-subitem">
+          <div class="ls-mb-subrow">
+            <a href="/lo/training-lab/#tracks" class="ls-mb-sublink">ຫຼັກສູດຝຶກອົບຮົມ</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-6-1" aria-expanded="false" aria-controls="mb-sec-6-1" aria-label="ຫຼັກສູດຝຶກອົບຮົມ">
+              <svg class="ls-icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-6-1" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/lo/training-lab/full-stack-web-engineering/" class="ls-mb-sublink">ວິສະວະກໍາເວັບເຕັມ stack</a></li><li class="ls-mb-subitem"><a href="/lo/training-lab/mobile-app-development/" class="ls-mb-sublink">ການພັດທະນາແອັບຯມືຖື</a></li><li class="ls-mb-subitem"><a href="/lo/training-lab/backend-apis-database-architecture/" class="ls-mb-sublink">ການຈັດການຂໍ້ມູນ ແລະການເຊື່ອມໂຍງ</a></li><li class="ls-mb-subitem"><a href="/lo/training-lab/ui-ux-product-systems/" class="ls-mb-sublink">UI/UX ແລະລະບົບຜະລິດຕະພັນ</a></li><li class="ls-mb-subitem"><a href="/lo/training-lab/qa-testing-automation/" class="ls-mb-sublink">QA, ການທົດສອບ &amp; ອັດຕະໂນມັດ</a></li><li class="ls-mb-subitem"><a href="/lo/training-lab/ai-workflow-automation/" class="ls-mb-sublink">ຫຼັກສູດການເຮັດວຽກອັດຕະໂນມັດດ້ວຍ AI</a></li></ul>
+          </div>
+        </li><li class="ls-mb-subitem"><a href="/lo/training-lab/#journey" class="ls-mb-sublink">ການເດີນທາງການຮຽນຮູ້</a></li><li class="ls-mb-subitem"><a href="/lo/training-lab/#apply" class="ls-mb-sublink">ແອັບພລິເຄຊັນກຸ່ມ</a></li><li class="ls-mb-subitem"><a href="/lo/training-lab/#faqs" class="ls-mb-sublink">ຄໍາຖາມທີ່ຖາມເລື້ອຍໆ</a></li></ul>
+          </div>
+        </li></ul>
+      </nav>
+      <div class="ls-mb-foot">
+        <p class="ls-mb-legal">LoopSpring Technologies &amp; Consultancy Pvt. Ltd.</p>
+      </div>
+    </aside>
+  </div>
+
+  
+  <script src="/assets/js/loopspring-app.js?v=43f416dce9" defer></script>
+</body>
+</html>

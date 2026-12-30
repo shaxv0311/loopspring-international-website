@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="km" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <title>QA ការធ្វើតេស្ត និងស្វ័យប្រវត្តិកម្ម | មន្ទីរពិសោធន៍បណ្តុះបណ្តាល | LoopSpring International</title>
+  <meta name="description" content="យុទ្ធសាស្ត្រសាកល្បង ឈុតពីចុងដល់ចុងនៃកម្មវិធីរុករកតាមអ៊ីនធឺណិត ការផ្ទៀងផ្ទាត់គ្រោងការណ៍ API និងច្រកទ្វារគុណភាព CI ។" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://loopspringinternational.com/km/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="en" href="https://loopspringinternational.com/en/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="ar" href="https://loopspringinternational.com/ar/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="es" href="https://loopspringinternational.com/es/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="pt" href="https://loopspringinternational.com/pt/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="fr" href="https://loopspringinternational.com/fr/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="tr" href="https://loopspringinternational.com/tr/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="ms" href="https://loopspringinternational.com/ms/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="lt" href="https://loopspringinternational.com/lt/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="lv" href="https://loopspringinternational.com/lv/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="id" href="https://loopspringinternational.com/id/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="vi" href="https://loopspringinternational.com/vi/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="th" href="https://loopspringinternational.com/th/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="fil" href="https://loopspringinternational.com/fil/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="si" href="https://loopspringinternational.com/si/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="km" href="https://loopspringinternational.com/km/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="lo" href="https://loopspringinternational.com/lo/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="mn" href="https://loopspringinternational.com/mn/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="kk" href="https://loopspringinternational.com/kk/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="uz" href="https://loopspringinternational.com/uz/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="ru" href="https://loopspringinternational.com/ru/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="ky" href="https://loopspringinternational.com/ky/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="ro" href="https://loopspringinternational.com/ro/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="bg" href="https://loopspringinternational.com/bg/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="sr" href="https://loopspringinternational.com/sr/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="bs" href="https://loopspringinternational.com/bs/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="sq" href="https://loopspringinternational.com/sq/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="mk" href="https://loopspringinternational.com/mk/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="ka" href="https://loopspringinternational.com/ka/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="hy" href="https://loopspringinternational.com/hy/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="az" href="https://loopspringinternational.com/az/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="sw" href="https://loopspringinternational.com/sw/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="am" href="https://loopspringinternational.com/am/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="nl" href="https://loopspringinternational.com/nl/training-lab/qa-testing-automation/" />
+  <link rel="alternate" hreflang="x-default" href="https://loopspringinternational.com/en/training-lab/qa-testing-automation/" />
+  
+
+  
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LoopSpring International" />
+  <meta property="og:locale" content="km_KH" />
+  <meta property="og:title" content="QA ការធ្វើតេស្ត និងស្វ័យប្រវត្តិកម្ម | មន្ទីរពិសោធន៍បណ្តុះបណ្តាល | LoopSpring International" />
+  <meta property="og:description" content="យុទ្ធសាស្ត្រសាកល្បង ឈុតពីចុងដល់ចុងនៃកម្មវិធីរុករកតាមអ៊ីនធឺណិត ការផ្ទៀងផ្ទាត់គ្រោងការណ៍ API និងច្រកទ្វារគុណភាព CI ។" />
+  <meta property="og:url" content="https://loopspringinternational.com/km/training-lab/qa-testing-automation/" />
+  <meta property="og:image" content="https://loopspringinternational.com/assets/images/og/loopspring.png" />
+  <meta property="og:image:secure_url" content="https://loopspringinternational.com/assets/images/og/loopspring.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="LoopSpring International" />
+
+  
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="QA ការធ្វើតេស្ត និងស្វ័យប្រវត្តិកម្ម | មន្ទីរពិសោធន៍បណ្តុះបណ្តាល | LoopSpring International" />
+  <meta name="twitter:description" content="យុទ្ធសាស្ត្រសាកល្បង ឈុតពីចុងដល់ចុងនៃកម្មវិធីរុករកតាមអ៊ីនធឺណិត ការផ្ទៀងផ្ទាត់គ្រោងការណ៍ API និងច្រកទ្វារគុណភាព CI ។" />
+  <meta name="twitter:image" content="https://loopspringinternational.com/assets/images/og/loopspring.png" />
+  <meta name="twitter:image:alt" content="LoopSpring International" />
+
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=a1e35ce7c6" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=1acf9131da" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=19a563c56a" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=37b7b293cb" />
+  <link rel="manifest" href="/site.webmanifest?v=8e622b466b" />
+
+  
+
+
+
+  
+  <link rel="stylesheet" href="/assets/css/loopspring-theme.css?v=4138e18e53" />
+  <style>:root {
+    --font-display: 'Audiowide', 'Sora', sans-serif;
+    --font-heading: 'Sora', 'Inter', sans-serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-tech: 'Aldrich', 'Sora', sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }</style>
+
+  <script>document.documentElement.classList.add('ls-js-ready');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"LoopSpring International","legalName":"LoopSpring Technologies & Consultancy Pvt. Ltd.","url":"https://loopspringinternational.com/","description":"ស្វែងរកកម្មវិធីផ្ទាល់ខ្លួន ការអភិវឌ្ឍន៍គេហទំព័រ និងទូរស័ព្ទ សេវាកម្មពពក និងស្វ័យប្រវត្តិកម្មសម្រាប់ក្រុមអន្តរជាតិ។ ប្រៀបធៀបឧទាហរណ៍គម្រោង និងការបណ្តុះបណ្តាល IT ជាក់ស្តែង។","logo":"https://loopspringinternational.com/assets/images/logo/loopspring-symbol.png","email":"connect@loopspringinternational.com","telephone":"+918438264512","@id":"https://loopspringinternational.com/#organization","alternateName":["LoopSpring","Loop Spring International"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"LoopSpring International","url":"https://loopspringinternational.com/km/","inLanguage":"km","description":"ស្វែងរកកម្មវិធីផ្ទាល់ខ្លួន ការអភិវឌ្ឍន៍គេហទំព័រ និងទូរស័ព្ទ សេវាកម្មពពក និងស្វ័យប្រវត្តិកម្មសម្រាប់ក្រុមអន្តរជាតិ។ ប្រៀបធៀបឧទាហរណ៍គម្រោង និងការបណ្តុះបណ្តាល IT ជាក់ស្តែង។","@id":"https://loopspringinternational.com/km/#website","publisher":{"@id":"https://loopspringinternational.com/#organization"},"alternateName":"LoopSpring"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ទំព័រដើម","item":"https://loopspringinternational.com/km/"},{"@type":"ListItem","position":2,"name":"មន្ទីរពិសោធន៍បណ្តុះបណ្តាល","item":"https://loopspringinternational.com/km/training-lab/"},{"@type":"ListItem","position":3,"name":"QA ការធ្វើតេស្ត និងស្វ័យប្រវត្តិកម្ម","item":"https://loopspringinternational.com/km/training-lab/qa-testing-automation/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"QA ការធ្វើតេស្ត និងស្វ័យប្រវត្តិកម្ម","description":"យុទ្ធសាស្ត្រសាកល្បង ឈុតពីចុងដល់ចុងនៃកម្មវិធីរុករកតាមអ៊ីនធឺណិត ការផ្ទៀងផ្ទាត់គ្រោងការណ៍ API និងច្រកទ្វារគុណភាព CI ។","provider":{"@type":"Organization","@id":"https://loopspringinternational.com/#organization","name":"LoopSpring International","url":"https://loopspringinternational.com/"},"url":"https://loopspringinternational.com/km/training-lab/qa-testing-automation/","@id":"https://loopspringinternational.com/km/training-lab/qa-testing-automation/#course"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"QA ការធ្វើតេស្ត និងស្វ័យប្រវត្តិកម្ម | មន្ទីរពិសោធន៍បណ្តុះបណ្តាល | LoopSpring International","description":"យុទ្ធសាស្ត្រសាកល្បង ឈុតពីចុងដល់ចុងនៃកម្មវិធីរុករកតាមអ៊ីនធឺណិត ការផ្ទៀងផ្ទាត់គ្រោងការណ៍ API និងច្រកទ្វារគុណភាព CI ។","url":"https://loopspringinternational.com/km/training-lab/qa-testing-automation/","inLanguage":"km","@id":"https://loopspringinternational.com/km/training-lab/qa-testing-automation/#webpage","isPartOf":{"@id":"https://loopspringinternational.com/km/#website"}}</script>
+<noscript><style>.ls-loader{display:none!important}[data-reveal]{opacity:1!important;transform:none!important}.ls-lang-switcher:focus-within .ls-lang-panel,.ls-lang-switcher:hover .ls-lang-panel{opacity:1;visibility:visible;pointer-events:auto}</style></noscript>
+  
+  
+</head>
+<body class="ls-body">
+  <a class="skip-link" href="#main-content">រំលងទៅមាតិកាសំខាន់</a>
+
+  
+  <div id="lsLoader" class="ls-loader" aria-hidden="true">
+    <img src="/assets/images/logo/loopspring-logo.png?v=22cb1c9638" alt="" width="162" height="40" class="ls-loader-logo" />
+    <div class="ls-loader-bar"></div>
+  </div>
+
+  
+
+  <div id="page" class="ls-site">
+    
+    <header class="ls-header" role="banner">
+      <div class="ls-header-inner">
+        <a href="/km/" class="ls-logo-link" aria-label="LoopSpring International — ទំព័រដើម">
+          <img src="/assets/images/logo/loopspring-logo.png?v=22cb1c9638" alt="LoopSpring International" class="ls-logo-full" width="130" height="32" />
+          <img src="/assets/images/logo/loopspring-symbol.png?v=a0f4f59d23" alt="LoopSpring International" class="ls-logo-symbol" width="32" height="32" />
+        </a>
+
+        <nav class="ls-desktop-nav" aria-label="ការរុករកបឋម">
+          <ul class="ls-nav-list"><li class="ls-nav-item">
+        <a href="/km/" class="ls-nav-link">ទំព័រដើម</a>
+      </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/km/about/" class="ls-nav-link">អំពី</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="អំពីម៉ឺនុយរង">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/km/about/#overview" class="ls-submenu-link" role="menuitem">ទិដ្ឋភាពទូទៅរបស់ក្រុមហ៊ុន</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/about/#who-we-are" class="ls-submenu-link" role="menuitem">តើយើងជានរណា</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/about/#vision" class="ls-submenu-link" role="menuitem">ចក្ខុវិស័យរបស់យើង។</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/about/#mission" class="ls-submenu-link" role="menuitem">បេសកកម្មរបស់យើង។</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/about/#approach" class="ls-submenu-link" role="menuitem">វិធីសាស្រ្តរបស់យើង។</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/about/#values" class="ls-submenu-link" role="menuitem">តម្លៃរបស់យើង។</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/about/#why-loopspring" class="ls-submenu-link" role="menuitem">ហេតុអ្វី? LoopSpring</a>
+      </li></ul>
+        </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/km/services/" class="ls-nav-link">សេវាកម្ម</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="ម៉ឺនុយរងសេវាកម្ម">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/km/services/" class="ls-submenu-link" role="menuitem">សេវាកម្មទាំងអស់។</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/services/custom-software-development/" class="ls-submenu-link" role="menuitem">ការអភិវឌ្ឍន៍កម្មវិធីផ្ទាល់ខ្លួន</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/services/web-mobile-app-development/" class="ls-submenu-link" role="menuitem">ការអភិវឌ្ឍន៍កម្មវិធីគេហទំព័រ និងទូរស័ព្ទ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/services/ui-ux-product-design/" class="ls-submenu-link" role="menuitem">UI/UX និងការរចនាផលិតផល</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/services/api-system-integration/" class="ls-submenu-link" role="menuitem">API និងការរួមបញ្ចូលប្រព័ន្ធ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/services/cloud-devops-infrastructure/" class="ls-submenu-link" role="menuitem">Cloud, DevOps និងហេដ្ឋារចនាសម្ព័ន្ធ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/services/legacy-system-modernization/" class="ls-submenu-link" role="menuitem">ទំនើបកម្មប្រព័ន្ធកេរ្តិ៍ដំណែល</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/services/qa-automated-testing/" class="ls-submenu-link" role="menuitem">QA &amp; ការធ្វើតេស្តស្វ័យប្រវត្តិ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/services/ai-workflow-automation/" class="ls-submenu-link" role="menuitem">AI និងស្វ័យប្រវត្តិកម្មលំហូរការងារ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/services/digital-marketing/" class="ls-submenu-link" role="menuitem">ទីផ្សារឌីជីថល</a>
+      </li><li class="ls-submenu-item ls-has-sub" role="none">
+          <div class="ls-submenu-row">
+            <a href="/km/solutions/" class="ls-submenu-link" role="menuitem">ដំណោះស្រាយអាជីវកម្ម</a>
+            <button type="button" class="ls-sub-toggle" aria-expanded="false" aria-label="ដំណោះស្រាយអាជីវកម្ម">
+              <svg class="ls-icon ls-caret-side" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="9 6 15 12 9 18"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l2" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/km/solutions/mvp-to-scale-launchpad/" class="ls-submenu-link" role="menuitem">អំពី mvp-to-scale launchpad ។</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/solutions/operations-workflow-automation/" class="ls-submenu-link" role="menuitem">ប្រតិបត្តិការ និងលំហូរការងារស្វ័យប្រវត្តិកម្ម</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/solutions/multi-region-cross-border-platforms/" class="ls-submenu-link" role="menuitem">វេទិកាពហុតំបន់ និងឆ្លងព្រំដែន</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/solutions/legacy-rescue-stabilization/" class="ls-submenu-link" role="menuitem">ការធ្វើទំនើបកម្មកម្មវិធី</a>
+      </li></ul>
+        </li></ul>
+        </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/km/projects/" class="ls-nav-link">គម្រោង</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="ម៉ឺនុយរងគម្រោង">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/km/projects/" class="ls-submenu-link" role="menuitem">គម្រោងទាំងអស់។</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/projects/#featured" class="ls-submenu-link" role="menuitem">ប្លង់មេដែលមានលក្ខណៈពិសេស</a>
+      </li><li class="ls-submenu-item ls-has-sub" role="none">
+          <div class="ls-submenu-row">
+            <a href="/km/industries/" class="ls-submenu-link" role="menuitem">ឧស្សាហកម្ម</a>
+            <button type="button" class="ls-sub-toggle" aria-expanded="false" aria-label="ឧស្សាហកម្ម">
+              <svg class="ls-icon ls-caret-side" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="9 6 15 12 9 18"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l2" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/km/industries/logistics-supply-chain/" class="ls-submenu-link" role="menuitem">ភស្តុភារ និងសង្វាក់ផ្គត់ផ្គង់</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/industries/ecommerce-retail/" class="ls-submenu-link" role="menuitem">ពាណិជ្ជកម្មអេឡិចត្រូនិក និងលក់រាយ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/industries/healthcare-wellness/" class="ls-submenu-link" role="menuitem">ការថែទាំសុខភាព និងសុខភាព</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/industries/finance-billing-systems/" class="ls-submenu-link" role="menuitem">ប្រព័ន្ធហិរញ្ញវត្ថុ និងវិក័យប័ត្រ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/industries/real-estate-construction/" class="ls-submenu-link" role="menuitem">អចលនទ្រព្យ និងសំណង់</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/industries/education-edtech/" class="ls-submenu-link" role="menuitem">ការអប់រំ &amp; EdTech</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/industries/hospitality-travel/" class="ls-submenu-link" role="menuitem">បដិសណ្ឋារកិច្ច និងការធ្វើដំណើរ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/industries/saas-tech-startups/" class="ls-submenu-link" role="menuitem">saas &amp; ការចាប់ផ្តើមបច្ចេកវិទ្យា</a>
+      </li></ul>
+        </li></ul>
+        </li><li class="ls-nav-item">
+        <a href="/km/testimonials/" class="ls-nav-link">មតិអតិថិជន</a>
+      </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/km/expansion/" class="ls-nav-link">ការពង្រីក</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="ម៉ឺនុយរងពង្រីក">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/km/expansion/" class="ls-submenu-link" role="menuitem">ផែនទីផ្លូវសកល</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/expansion/international-agencies/" class="ls-submenu-link" role="menuitem">ទីភ្នាក់ងារអន្តរជាតិ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/expansion/strategic-partnerships/" class="ls-submenu-link" role="menuitem">ភាពជាដៃគូយុទ្ធសាស្ត្រ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/careers/" class="ls-submenu-link" role="menuitem">អាជីព</a>
+      </li></ul>
+        </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/km/training-lab/" class="ls-nav-link is-active" aria-current="page">មន្ទីរពិសោធន៍បណ្តុះបណ្តាល</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="ម៉ឺនុយរងមន្ទីរពិសោធន៍">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/km/training-lab/" class="ls-submenu-link" role="menuitem">ទិដ្ឋភាពទូទៅនៃមន្ទីរពិសោធន៍បណ្តុះបណ្តាល</a>
+      </li><li class="ls-submenu-item ls-has-sub" role="none">
+          <div class="ls-submenu-row">
+            <a href="/km/training-lab/#tracks" class="ls-submenu-link" role="menuitem">កម្មវិធីបណ្តុះបណ្តាល</a>
+            <button type="button" class="ls-sub-toggle" aria-expanded="false" aria-label="កម្មវិធីបណ្តុះបណ្តាល">
+              <svg class="ls-icon ls-caret-side" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="9 6 15 12 9 18"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l2" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/km/training-lab/full-stack-web-engineering/" class="ls-submenu-link" role="menuitem">វិស្វកម្មគេហទំព័រពេញជង់</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/training-lab/mobile-app-development/" class="ls-submenu-link" role="menuitem">ការអភិវឌ្ឍន៍កម្មវិធីទូរស័ព្ទ</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/training-lab/backend-apis-database-architecture/" class="ls-submenu-link" role="menuitem">ការគ្រប់គ្រងទិន្នន័យ និងការរួមបញ្ចូល</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/training-lab/ui-ux-product-systems/" class="ls-submenu-link" role="menuitem">UI/UX និងប្រព័ន្ធផលិតផល</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/training-lab/qa-testing-automation/" class="ls-submenu-link" role="menuitem">QA ការធ្វើតេស្ត និងស្វ័យប្រវត្តិកម្ម</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/training-lab/ai-workflow-automation/" class="ls-submenu-link" role="menuitem">វគ្គបណ្តុះបណ្តាលស្វ័យប្រវត្តិកម្មការងារដោយប្រើ AI</a>
+      </li></ul>
+        </li><li class="ls-submenu-item" role="none">
+        <a href="/km/training-lab/#journey" class="ls-submenu-link" role="menuitem">ដំណើរសិក្សា</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/training-lab/#apply" class="ls-submenu-link" role="menuitem">កម្មវិធីក្រុម</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/km/training-lab/#faqs" class="ls-submenu-link" role="menuitem">សំណួរដែលសួរញឹកញាប់</a>
+      </li></ul>
+        </li></ul>
+        </nav>
+
+        <div class="ls-header-right">
+          
+  <div class="ls-lang-switcher" data-lang-switcher>
+    <button type="button" class="ls-lang-trigger" data-lang-toggle aria-expanded="false" aria-labelledby="ls-current-lang ls-lang-title">
+      <span id="ls-lang-title" class="ls-visually-hidden">ភាសា</span>
+      <span id="ls-current-lang"><span class="ls-lang-code">KM</span><span class="ls-lang-trigger-name"><span class="ls-lang-native">ខ្មែរ</span></span></span>
+      <svg class="ls-icon ls-lang-caret" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="ls-lang-panel" data-lang-panel role="region" aria-label="ភាសា">
+      <div class="ls-lang-search-wrap">
+        <span class="ls-lang-search-icon"><svg class="ls-icon " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg></span>
+        <input type="search" class="ls-lang-search" data-lang-search placeholder="ស្វែងរកភាសា..." aria-label="ស្វែងរកភាសា...">
+      </div>
+      <div class="ls-lang-list"><a href="/en/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="en" data-lang-haystack="English English en Latin">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">English</span>
+          <span class="ls-lang-sub">English · EN</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/ar/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="ar" data-lang-haystack="Arabic العربية ar Arabic">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">العربية</span>
+          <span class="ls-lang-sub">Arabic · AR</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/es/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="es" data-lang-haystack="Spanish Español es Latin">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Español</span>
+          <span class="ls-lang-sub">Spanish · ES</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/pt/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="pt" data-lang-haystack="Portuguese português pt Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">português</span>
+          <span class="ls-lang-sub">Portuguese · PT</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/fr/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="fr" data-lang-haystack="French Français fr Latin">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Français</span>
+          <span class="ls-lang-sub">French · FR</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/tr/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="tr" data-lang-haystack="Turkish Türkçe tr Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Türkçe</span>
+          <span class="ls-lang-sub">Turkish · TR</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/ms/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="ms" data-lang-haystack="Malay Melayu ms Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Melayu</span>
+          <span class="ls-lang-sub">Malay · MS</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/lt/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="lt" data-lang-haystack="Lithuanian lietuvių lt Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">lietuvių</span>
+          <span class="ls-lang-sub">Lithuanian · LT</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/lv/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="lv" data-lang-haystack="Latvian latviešu lv Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">latviešu</span>
+          <span class="ls-lang-sub">Latvian · LV</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/id/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="id" data-lang-haystack="Indonesian Indonesia id Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Indonesia</span>
+          <span class="ls-lang-sub">Indonesian · ID</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/vi/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="vi" data-lang-haystack="Vietnamese Tiếng Việt vi Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Tiếng Việt</span>
+          <span class="ls-lang-sub">Vietnamese · VI</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/th/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="th" data-lang-haystack="Thai ไทย th Thai">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">ไทย</span>
+          <span class="ls-lang-sub">Thai · TH</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/fil/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="fil" data-lang-haystack="Filipino Filipino fil Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Filipino</span>
+          <span class="ls-lang-sub">Filipino · FIL</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/si/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="si" data-lang-haystack="Sinhala සිංහල si Sinh">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">සිංහල</span>
+          <span class="ls-lang-sub">Sinhala · SI</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/km/training-lab/qa-testing-automation/" class="ls-lang-option is-active" data-lang-item data-lang-code="km" data-lang-haystack="Khmer ខ្មែរ km Khmr" aria-current="true">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">ខ្មែរ</span>
+          <span class="ls-lang-sub">Khmer · KM</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-current">សកម្ម</span></a><a href="/lo/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="lo" data-lang-haystack="Lao ລາວ lo Laoo">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">ລາວ</span>
+          <span class="ls-lang-sub">Lao · LO</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/mn/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="mn" data-lang-haystack="Mongolian монгол mn Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">монгол</span>
+          <span class="ls-lang-sub">Mongolian · MN</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/kk/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="kk" data-lang-haystack="Kazakh қазақ тілі kk Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">қазақ тілі</span>
+          <span class="ls-lang-sub">Kazakh · KK</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/uz/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="uz" data-lang-haystack="Uzbek o‘zbek uz Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">o‘zbek</span>
+          <span class="ls-lang-sub">Uzbek · UZ</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/ru/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="ru" data-lang-haystack="Russian русский ru Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">русский</span>
+          <span class="ls-lang-sub">Russian · RU</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/ky/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="ky" data-lang-haystack="Kyrgyz кыргызча ky Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">кыргызча</span>
+          <span class="ls-lang-sub">Kyrgyz · KY</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/ro/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="ro" data-lang-haystack="Romanian română ro Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">română</span>
+          <span class="ls-lang-sub">Romanian · RO</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/bg/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="bg" data-lang-haystack="Bulgarian български bg Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">български</span>
+          <span class="ls-lang-sub">Bulgarian · BG</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/sr/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="sr" data-lang-haystack="Serbian српски sr Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">српски</span>
+          <span class="ls-lang-sub">Serbian · SR</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/bs/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="bs" data-lang-haystack="Bosnian bosanski bs Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">bosanski</span>
+          <span class="ls-lang-sub">Bosnian · BS</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/sq/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="sq" data-lang-haystack="Albanian shqip sq Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">shqip</span>
+          <span class="ls-lang-sub">Albanian · SQ</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/mk/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="mk" data-lang-haystack="Macedonian македонски mk Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">македонски</span>
+          <span class="ls-lang-sub">Macedonian · MK</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/ka/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="ka" data-lang-haystack="Georgian ქართული ka Geor">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">ქართული</span>
+          <span class="ls-lang-sub">Georgian · KA</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/hy/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="hy" data-lang-haystack="Armenian հայերեն hy Armn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">հայերեն</span>
+          <span class="ls-lang-sub">Armenian · HY</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/az/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="az" data-lang-haystack="Azerbaijani azərbaycan az Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">azərbaycan</span>
+          <span class="ls-lang-sub">Azerbaijani · AZ</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/sw/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="sw" data-lang-haystack="Swahili Kiswahili sw Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Kiswahili</span>
+          <span class="ls-lang-sub">Swahili · SW</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/am/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="am" data-lang-haystack="Amharic አማርኛ am Ethi">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">አማርኛ</span>
+          <span class="ls-lang-sub">Amharic · AM</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a><a href="/nl/training-lab/qa-testing-automation/" class="ls-lang-option" data-lang-item data-lang-code="nl" data-lang-haystack="Dutch Nederlands nl Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Nederlands</span>
+          <span class="ls-lang-sub">Dutch · NL</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">មើលជាមុន</span></a></div>
+      <div class="ls-lang-foot">ប្តូរភាសាដើម្បីអានទំព័រនេះ។ ការបកប្រែត្រូវបានសម្គាល់ថាជាការមើលជាមុនកំពុងត្រូវបានពិនិត្យ។</div>
+    </div>
+  </div>
+          <button type="button" class="ls-hamburger" data-mb-open aria-expanded="false" aria-controls="lsMobileDrawer" aria-label="ម៉ឺនុយ">
+            <svg class="ls-icon " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="ls-main">
+      
+  <section class="ls-hero">
+    <div class="ls-hero-grid-pattern" aria-hidden="true"></div>
+    <div class="ls-container ls-hero-inner is-compact">
+      <nav class="ls-breadcrumb" aria-label="ម្សៅនំប៉័ង">
+          <a href="/km/">ទំព័រដើម</a><span aria-hidden="true">/</span><a href="/km/training-lab/">មន្ទីរពិសោធន៍បណ្តុះបណ្តាល</a><span aria-hidden="true">/</span><span aria-current="page" style="color:var(--ls-navy);font-weight:600;">QA ការធ្វើតេស្ត និងស្វ័យប្រវត្តិកម្ម</span>
+        </nav>
+      <div class="ls-hero-badge">TRK-05 · មន្ទីរពិសោធន៍បណ្តុះបណ្តាល</div>
+      <h1 class="ls-hero-title">
+        <span class="ls-text-gradient">QA ការធ្វើតេស្ត និងស្វ័យប្រវត្តិកម្ម</span>
+        
+      </h1>
+      
+      <p class="ls-hero-subtitle">យុទ្ធសាស្ត្រសាកល្បង ឈុតពីចុងដល់ចុងនៃកម្មវិធីរុករកតាមអ៊ីនធឺណិត ការផ្ទៀងផ្ទាត់គ្រោងការណ៍ API និងច្រកទ្វារគុណភាព CI ។</p>
+      
+    </div>
+  </section>
+          <section class="ls-section"><div class="ls-container">
+            <div class="mb-5">
+  <div class="ls-notice-bar is-teal">
+    <div class="font-tech" style="font-size:11px;color:var(--ls-blue-dark);margin-bottom:4px;">ជំនាញអនុវត្ត</div>បង្កើតគម្រោងសម្រាប់បង្ហាញស្នាដៃ និងរៀនពន្យល់ពីការសម្រេចចិត្តផ្នែកបច្ចេកទេសរបស់អ្នក។</div><details class="ls-faq-item" style="margin-top:12px"><summary style="cursor:pointer;font-weight:600;padding:12px 0">តើ LoopSpring Training Lab ធានាការងារ ឬកន្លែងទេ?</summary><div class="ls-faq-body">LoopSpring មន្ទីរពិសោធន៍បណ្តុះបណ្តាលផ្តោតលើការកសាងជំនាញបច្ចេកទេសដែលមានរចនាសម្ព័ន្ធ វិន័យវិស្វកម្ម និងការអនុវត្តផលប័ត្រ។ ការ​ចូល​រួម​មិន​ធានា​ពី​ការងារ ការ​ដាក់​ការងារ ឬ​ការងារ​ទេ។</div></details></div>
+            <div class="ls-split-story">
+              <div>
+                <h2 style="font-size:1.35rem;margin-bottom:14px;">ជំនាញស្នូលគ្របដណ្តប់</h2>
+                <ul class="ls-check-list mb-5"><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="5 12.5 9.5 17 19 7"/></svg><span>សាកល្បងយុទ្ធសាស្រ្ត គំរូករណីគែម និង triage ពិការភាព</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="5 12.5 9.5 17 19 7"/></svg><span>ស្វ័យប្រវត្តិកម្មពីចុងដល់ចុងរបស់កម្មវិធីរុករកតាមអ៊ីនធឺណិតជាមួយនឹងក្របខ័ណ្ឌទំនើប</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="5 12.5 9.5 17 19 7"/></svg><span>សំណើ API/ការអះអាងគ្រោងការណ៍ និងការត្រួតពិនិត្យតំរែតំរង់</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="5 12.5 9.5 17 19 7"/></svg><span>ភាពងាយស្រួល និងការធ្វើតេស្តផ្សែងនៃច្រកចូលមើលដែលឆ្លើយតប</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="5 12.5 9.5 17 19 7"/></svg><span>ការរួមបញ្ចូលឈុតស្វ័យប្រវត្តិទៅក្នុងបំពង់ CI</span></li></ul>
+                <h2 style="font-size:1.25rem;margin-bottom:8px;">ទស្សនិកជនដែលមានបំណង</h2>
+                <p style="color:var(--ls-muted);margin-bottom:24px;">អ្នកវិភាគគុណភាព វិស្វករវ័យក្មេង និងអ្នកអភិវឌ្ឍន៍ បង្កើតទំនុកចិត្តក្នុងការផ្ទៀងផ្ទាត់ដោយស្វ័យប្រវត្តិ។</p>
+                <h2 style="font-size:1.25rem;margin-bottom:8px;">ការផ្តោតអារម្មណ៍ Capstone</h2>
+                <p style="color:var(--ls-muted);margin:0;">ផ្តល់ឈុតតេស្ត E2E និង API ស្វ័យប្រវត្តិដែលរួមបញ្ចូលទៅក្នុងលំហូរការងារនៃការរួមបញ្ចូលជាបន្តបន្ទាប់ជាមួយនឹងការរាយការណ៍ពីការបរាជ័យ។</p>
+                <div class="d-flex flex-wrap gap-3 mt-4"><a class="ls-editorial-link" href="/km/training-lab/full-stack-web-engineering/">វិស្វកម្មគេហទំព័រពេញជង់</a><a class="ls-editorial-link" href="/km/training-lab/mobile-app-development/">ការអភិវឌ្ឍន៍កម្មវិធីទូរស័ព្ទ</a></div>
+              </div>
+              <div><div class="ls-direct-contact">
+   <div class="ls-eyebrow">មន្ទីរពិសោធន៍បណ្តុះបណ្តាល</div>
+   <a class="ls-editorial-link ls-enquiry-email" dir="ltr" href="mailto:connect@loopspringinternational.com">connect@loopspringinternational.com</a>
+<a class="ls-editorial-link ls-enquiry-email" dir="ltr" href="tel:+918438264512">+91 84382 64512</a>
+ </div></div>
+            </div>
+          </div></section>
+    </main>
+
+    
+    <footer class="ls-footer" role="contentinfo">
+      <div class="ls-container">
+        <div class="ls-footer-top">
+          <div class="ls-footer-brand">
+            <a href="/km/" class="ls-footer-logo" aria-label="LoopSpring International">
+              <img src="/assets/images/logo/loopspring-logo.png?v=22cb1c9638" alt="LoopSpring International" width="176" height="36" />
+            </a>
+            <div class="ls-footer-brand-rule" aria-hidden="true"></div>
+            <p class="ls-footer-desc">យើងបង្កើតកម្មវិធីដែលជួយក្រុមរបស់អ្នកកែលម្អគុណភាពសេវាកម្ម និងឈានចូលទីផ្សារថ្មី។</p>
+            <a class="ls-enquiry-email" dir="ltr" href="mailto:connect@loopspringinternational.com">connect@loopspringinternational.com</a>
+<a class="ls-enquiry-email" dir="ltr" href="tel:+918438264512">+91 84382 64512</a>
+            <p class="ls-footer-legal">LoopSpring Technologies &amp; Consultancy Pvt. Ltd.</p>
+          </div>
+
+          <div class="ls-footer-cols">
+            
+      <div class="ls-footer-col">
+        <h3 class="ls-footer-heading">ក្រុមហ៊ុន</h3>
+        <ul class="ls-footer-list">
+          <li><a href="/km/about/">អំពី</a></li><li><a href="/km/services/">សេវាកម្ម</a></li><li><a href="/km/projects/">គម្រោង</a></li><li><a href="/km/expansion/">ការពង្រីក</a></li><li><a href="/km/training-lab/">មន្ទីរពិសោធន៍បណ្តុះបណ្តាល</a></li><li><a href="/km/contact/">ទំនាក់ទំនង</a></li>
+        </ul>
+      </div>
+      <div class="ls-footer-col">
+        <h3 class="ls-footer-heading">សេវាកម្ម</h3>
+        <ul class="ls-footer-list">
+          <li><a href="/km/services/custom-software-development/">ការអភិវឌ្ឍន៍កម្មវិធីផ្ទាល់ខ្លួន</a></li><li><a href="/km/services/web-mobile-app-development/">ការអភិវឌ្ឍន៍កម្មវិធីគេហទំព័រ និងទូរស័ព្ទ</a></li><li><a href="/km/services/ui-ux-product-design/">UI/UX និងការរចនាផលិតផល</a></li><li><a href="/km/services/api-system-integration/">API និងការរួមបញ្ចូលប្រព័ន្ធ</a></li><li><a href="/km/services/cloud-devops-infrastructure/">Cloud, DevOps និងហេដ្ឋារចនាសម្ព័ន្ធ</a></li><li><a href="/km/services/legacy-system-modernization/">ទំនើបកម្មប្រព័ន្ធកេរ្តិ៍ដំណែល</a></li><li><a href="/km/services/qa-automated-testing/">QA &amp; ការធ្វើតេស្តស្វ័យប្រវត្តិ</a></li><li><a href="/km/services/ai-workflow-automation/">AI និងស្វ័យប្រវត្តិកម្មលំហូរការងារ</a></li><li><a href="/km/services/digital-marketing/">ទីផ្សារឌីជីថល</a></li>
+        </ul>
+      </div>
+      <div class="ls-footer-col">
+        <h3 class="ls-footer-heading">ឱកាស</h3>
+        <ul class="ls-footer-list">
+          <li><a href="/km/expansion/strategic-partnerships/">ភាពជាដៃគូអន្តរជាតិ</a></li><li><a href="/km/expansion/international-agencies/">ការតែងតាំងភ្នាក់ងារ</a></li><li><a href="/km/careers/">អាជីព</a></li><li><a href="/km/training-lab/">ឱកាសបណ្តុះបណ្តាល</a></li>
+        </ul>
+      </div>
+            <div class="ls-footer-col">
+              <h3 class="ls-footer-heading">ភ្ជាប់</h3>
+              <div class="ls-social-row"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ls-footer-bottom">
+          <span>© 2026 LoopSpring International. រក្សា រ សិទ្ធ គ្រប់យ៉ាង</span>
+          <button type="button" class="ls-footer-top-btn action-go-top">
+            <span>ត្រឡប់ទៅកំពូល</span>
+            <svg class="ls-icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="6 11 12 5 18 11"/></svg>
+          </button>
+        </div>
+
+        <div class="ls-footer-watermark" aria-hidden="true">LOOPSPRING</div>
+      </div>
+    </footer>
+
+    
+    <div class="ls-mb-backdrop" data-mb-backdrop hidden></div>
+    <aside id="lsMobileDrawer" class="ls-mb-drawer" role="dialog" aria-modal="true" aria-label="ម៉ឺនុយ" hidden>
+      <div class="ls-mb-head">
+        <a href="/km/" class="ls-logo-link" aria-label="LoopSpring International">
+          <img src="/assets/images/logo/loopspring-symbol.png?v=a0f4f59d23" alt="LoopSpring International" width="30" height="30" style="height:30px;width:30px;object-fit:contain;" />
+        </a>
+        <button type="button" class="ls-mb-close" data-mb-close aria-label="បិទ">
+          <svg class="ls-icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+          <span>បិទ</span>
+        </button>
+      </div>
+      <nav class="ls-mb-body" aria-label="ការរុករកតាមទូរស័ព្ទ">
+        <ul class="ls-mb-list"><li class="ls-mb-item"><a href="/km/" class="ls-mb-link">ទំព័រដើម</a></li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/km/about/" class="ls-mb-link">អំពី</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-1" aria-expanded="false" aria-controls="mb-sec-1" aria-label="អំពី">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-1" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/km/about/#overview" class="ls-mb-sublink">ទិដ្ឋភាពទូទៅរបស់ក្រុមហ៊ុន</a></li><li class="ls-mb-subitem"><a href="/km/about/#who-we-are" class="ls-mb-sublink">តើយើងជានរណា</a></li><li class="ls-mb-subitem"><a href="/km/about/#vision" class="ls-mb-sublink">ចក្ខុវិស័យរបស់យើង។</a></li><li class="ls-mb-subitem"><a href="/km/about/#mission" class="ls-mb-sublink">បេសកកម្មរបស់យើង។</a></li><li class="ls-mb-subitem"><a href="/km/about/#approach" class="ls-mb-sublink">វិធីសាស្រ្តរបស់យើង។</a></li><li class="ls-mb-subitem"><a href="/km/about/#values" class="ls-mb-sublink">តម្លៃរបស់យើង។</a></li><li class="ls-mb-subitem"><a href="/km/about/#why-loopspring" class="ls-mb-sublink">ហេតុអ្វី? LoopSpring</a></li></ul>
+          </div>
+        </li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/km/services/" class="ls-mb-link">សេវាកម្ម</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-2" aria-expanded="false" aria-controls="mb-sec-2" aria-label="សេវាកម្ម">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-2" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/km/services/" class="ls-mb-sublink">សេវាកម្មទាំងអស់។</a></li><li class="ls-mb-subitem"><a href="/km/services/custom-software-development/" class="ls-mb-sublink">ការអភិវឌ្ឍន៍កម្មវិធីផ្ទាល់ខ្លួន</a></li><li class="ls-mb-subitem"><a href="/km/services/web-mobile-app-development/" class="ls-mb-sublink">ការអភិវឌ្ឍន៍កម្មវិធីគេហទំព័រ និងទូរស័ព្ទ</a></li><li class="ls-mb-subitem"><a href="/km/services/ui-ux-product-design/" class="ls-mb-sublink">UI/UX និងការរចនាផលិតផល</a></li><li class="ls-mb-subitem"><a href="/km/services/api-system-integration/" class="ls-mb-sublink">API និងការរួមបញ្ចូលប្រព័ន្ធ</a></li><li class="ls-mb-subitem"><a href="/km/services/cloud-devops-infrastructure/" class="ls-mb-sublink">Cloud, DevOps និងហេដ្ឋារចនាសម្ព័ន្ធ</a></li><li class="ls-mb-subitem"><a href="/km/services/legacy-system-modernization/" class="ls-mb-sublink">ទំនើបកម្មប្រព័ន្ធកេរ្តិ៍ដំណែល</a></li><li class="ls-mb-subitem"><a href="/km/services/qa-automated-testing/" class="ls-mb-sublink">QA &amp; ការធ្វើតេស្តស្វ័យប្រវត្តិ</a></li><li class="ls-mb-subitem"><a href="/km/services/ai-workflow-automation/" class="ls-mb-sublink">AI និងស្វ័យប្រវត្តិកម្មលំហូរការងារ</a></li><li class="ls-mb-subitem"><a href="/km/services/digital-marketing/" class="ls-mb-sublink">ទីផ្សារឌីជីថល</a></li><li class="ls-mb-subitem">
+          <div class="ls-mb-subrow">
+            <a href="/km/solutions/" class="ls-mb-sublink">ដំណោះស្រាយអាជីវកម្ម</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-2-10" aria-expanded="false" aria-controls="mb-sec-2-10" aria-label="ដំណោះស្រាយអាជីវកម្ម">
+              <svg class="ls-icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-2-10" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/km/solutions/mvp-to-scale-launchpad/" class="ls-mb-sublink">អំពី mvp-to-scale launchpad ។</a></li><li class="ls-mb-subitem"><a href="/km/solutions/operations-workflow-automation/" class="ls-mb-sublink">ប្រតិបត្តិការ និងលំហូរការងារស្វ័យប្រវត្តិកម្ម</a></li><li class="ls-mb-subitem"><a href="/km/solutions/multi-region-cross-border-platforms/" class="ls-mb-sublink">វេទិកាពហុតំបន់ និងឆ្លងព្រំដែន</a></li><li class="ls-mb-subitem"><a href="/km/solutions/legacy-rescue-stabilization/" class="ls-mb-sublink">ការធ្វើទំនើបកម្មកម្មវិធី</a></li></ul>
+          </div>
+        </li></ul>
+          </div>
+        </li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/km/projects/" class="ls-mb-link">គម្រោង</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-3" aria-expanded="false" aria-controls="mb-sec-3" aria-label="គម្រោង">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-3" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/km/projects/" class="ls-mb-sublink">គម្រោងទាំងអស់។</a></li><li class="ls-mb-subitem"><a href="/km/projects/#featured" class="ls-mb-sublink">ប្លង់មេដែលមានលក្ខណៈពិសេស</a></li><li class="ls-mb-subitem">
+          <div class="ls-mb-subrow">
+            <a href="/km/industries/" class="ls-mb-sublink">ឧស្សាហកម្ម</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-3-2" aria-expanded="false" aria-controls="mb-sec-3-2" aria-label="ឧស្សាហកម្ម">
+              <svg class="ls-icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-3-2" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/km/industries/logistics-supply-chain/" class="ls-mb-sublink">ភស្តុភារ និងសង្វាក់ផ្គត់ផ្គង់</a></li><li class="ls-mb-subitem"><a href="/km/industries/ecommerce-retail/" class="ls-mb-sublink">ពាណិជ្ជកម្មអេឡិចត្រូនិក និងលក់រាយ</a></li><li class="ls-mb-subitem"><a href="/km/industries/healthcare-wellness/" class="ls-mb-sublink">ការថែទាំសុខភាព និងសុខភាព</a></li><li class="ls-mb-subitem"><a href="/km/industries/finance-billing-systems/" class="ls-mb-sublink">ប្រព័ន្ធហិរញ្ញវត្ថុ និងវិក័យប័ត្រ</a></li><li class="ls-mb-subitem"><a href="/km/industries/real-estate-construction/" class="ls-mb-sublink">អចលនទ្រព្យ និងសំណង់</a></li><li class="ls-mb-subitem"><a href="/km/industries/education-edtech/" class="ls-mb-sublink">ការអប់រំ &amp; EdTech</a></li><li class="ls-mb-subitem"><a href="/km/industries/hospitality-travel/" class="ls-mb-sublink">បដិសណ្ឋារកិច្ច និងការធ្វើដំណើរ</a></li><li class="ls-mb-subitem"><a href="/km/industries/saas-tech-startups/" class="ls-mb-sublink">saas &amp; ការចាប់ផ្តើមបច្ចេកវិទ្យា</a></li></ul>
+          </div>
+        </li></ul>
+          </div>
+        </li><li class="ls-mb-item"><a href="/km/testimonials/" class="ls-mb-link">មតិអតិថិជន</a></li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/km/expansion/" class="ls-mb-link">ការពង្រីក</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-5" aria-expanded="false" aria-controls="mb-sec-5" aria-label="ការពង្រីក">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-5" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/km/expansion/" class="ls-mb-sublink">ផែនទីផ្លូវសកល</a></li><li class="ls-mb-subitem"><a href="/km/expansion/international-agencies/" class="ls-mb-sublink">ទីភ្នាក់ងារអន្តរជាតិ</a></li><li class="ls-mb-subitem"><a href="/km/expansion/strategic-partnerships/" class="ls-mb-sublink">ភាពជាដៃគូយុទ្ធសាស្ត្រ</a></li><li class="ls-mb-subitem"><a href="/km/careers/" class="ls-mb-sublink">អាជីព</a></li></ul>
+          </div>
+        </li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/km/training-lab/" class="ls-mb-link">មន្ទីរពិសោធន៍បណ្តុះបណ្តាល</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-6" aria-expanded="false" aria-controls="mb-sec-6" aria-label="មន្ទីរពិសោធន៍បណ្តុះបណ្តាល">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-6" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/km/training-lab/" class="ls-mb-sublink">ទិដ្ឋភាពទូទៅនៃមន្ទីរពិសោធន៍បណ្តុះបណ្តាល</a></li><li class="ls-mb-subitem">
+          <div class="ls-mb-subrow">
+            <a href="/km/training-lab/#tracks" class="ls-mb-sublink">កម្មវិធីបណ្តុះបណ្តាល</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-6-1" aria-expanded="false" aria-controls="mb-sec-6-1" aria-label="កម្មវិធីបណ្តុះបណ្តាល">
+              <svg class="ls-icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-6-1" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/km/training-lab/full-stack-web-engineering/" class="ls-mb-sublink">វិស្វកម្មគេហទំព័រពេញជង់</a></li><li class="ls-mb-subitem"><a href="/km/training-lab/mobile-app-development/" class="ls-mb-sublink">ការអភិវឌ្ឍន៍កម្មវិធីទូរស័ព្ទ</a></li><li class="ls-mb-subitem"><a href="/km/training-lab/backend-apis-database-architecture/" class="ls-mb-sublink">ការគ្រប់គ្រងទិន្នន័យ និងការរួមបញ្ចូល</a></li><li class="ls-mb-subitem"><a href="/km/training-lab/ui-ux-product-systems/" class="ls-mb-sublink">UI/UX និងប្រព័ន្ធផលិតផល</a></li><li class="ls-mb-subitem"><a href="/km/training-lab/qa-testing-automation/" class="ls-mb-sublink">QA ការធ្វើតេស្ត និងស្វ័យប្រវត្តិកម្ម</a></li><li class="ls-mb-subitem"><a href="/km/training-lab/ai-workflow-automation/" class="ls-mb-sublink">វគ្គបណ្តុះបណ្តាលស្វ័យប្រវត្តិកម្មការងារដោយប្រើ AI</a></li></ul>
+          </div>
+        </li><li class="ls-mb-subitem"><a href="/km/training-lab/#journey" class="ls-mb-sublink">ដំណើរសិក្សា</a></li><li class="ls-mb-subitem"><a href="/km/training-lab/#apply" class="ls-mb-sublink">កម្មវិធីក្រុម</a></li><li class="ls-mb-subitem"><a href="/km/training-lab/#faqs" class="ls-mb-sublink">សំណួរដែលសួរញឹកញាប់</a></li></ul>
+          </div>
+        </li></ul>
+      </nav>
+      <div class="ls-mb-foot">
+        <p class="ls-mb-legal">LoopSpring Technologies &amp; Consultancy Pvt. Ltd.</p>
+      </div>
+    </aside>
+  </div>
+
+  
+  <script src="/assets/js/loopspring-app.js?v=43f416dce9" defer></script>
+</body>
+</html>

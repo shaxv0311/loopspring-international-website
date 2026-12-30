@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="ro" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <title>TenantCore · platformă SaaS pentru mai multe organizații · Concept de proiect | LoopSpring International</title>
+  <meta name="description" content="Arhitectura SaaS de start gata de producție cu izolare a spațiului de lucru, invitații, coșuri SSO/OIDC, RBAC și trasee de audit." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://loopspringinternational.com/ro/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="en" href="https://loopspringinternational.com/en/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="ar" href="https://loopspringinternational.com/ar/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="es" href="https://loopspringinternational.com/es/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="pt" href="https://loopspringinternational.com/pt/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="fr" href="https://loopspringinternational.com/fr/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="tr" href="https://loopspringinternational.com/tr/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="ms" href="https://loopspringinternational.com/ms/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="lt" href="https://loopspringinternational.com/lt/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="lv" href="https://loopspringinternational.com/lv/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="id" href="https://loopspringinternational.com/id/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="vi" href="https://loopspringinternational.com/vi/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="th" href="https://loopspringinternational.com/th/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="fil" href="https://loopspringinternational.com/fil/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="si" href="https://loopspringinternational.com/si/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="km" href="https://loopspringinternational.com/km/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="lo" href="https://loopspringinternational.com/lo/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="mn" href="https://loopspringinternational.com/mn/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="kk" href="https://loopspringinternational.com/kk/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="uz" href="https://loopspringinternational.com/uz/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="ru" href="https://loopspringinternational.com/ru/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="ky" href="https://loopspringinternational.com/ky/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="ro" href="https://loopspringinternational.com/ro/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="bg" href="https://loopspringinternational.com/bg/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="sr" href="https://loopspringinternational.com/sr/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="bs" href="https://loopspringinternational.com/bs/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="sq" href="https://loopspringinternational.com/sq/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="mk" href="https://loopspringinternational.com/mk/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="ka" href="https://loopspringinternational.com/ka/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="hy" href="https://loopspringinternational.com/hy/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="az" href="https://loopspringinternational.com/az/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="sw" href="https://loopspringinternational.com/sw/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="am" href="https://loopspringinternational.com/am/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="nl" href="https://loopspringinternational.com/nl/projects/tenantcore-saas-foundation/" />
+  <link rel="alternate" hreflang="x-default" href="https://loopspringinternational.com/en/projects/tenantcore-saas-foundation/" />
+  
+
+  
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LoopSpring International" />
+  <meta property="og:locale" content="ro_RO" />
+  <meta property="og:title" content="TenantCore · platformă SaaS pentru mai multe organizații · Concept de proiect | LoopSpring International" />
+  <meta property="og:description" content="Arhitectura SaaS de start gata de producție cu izolare a spațiului de lucru, invitații, coșuri SSO/OIDC, RBAC și trasee de audit." />
+  <meta property="og:url" content="https://loopspringinternational.com/ro/projects/tenantcore-saas-foundation/" />
+  <meta property="og:image" content="https://loopspringinternational.com/assets/images/og/loopspring.png" />
+  <meta property="og:image:secure_url" content="https://loopspringinternational.com/assets/images/og/loopspring.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="LoopSpring International" />
+
+  
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TenantCore · platformă SaaS pentru mai multe organizații · Concept de proiect | LoopSpring International" />
+  <meta name="twitter:description" content="Arhitectura SaaS de start gata de producție cu izolare a spațiului de lucru, invitații, coșuri SSO/OIDC, RBAC și trasee de audit." />
+  <meta name="twitter:image" content="https://loopspringinternational.com/assets/images/og/loopspring.png" />
+  <meta name="twitter:image:alt" content="LoopSpring International" />
+
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=a1e35ce7c6" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=1acf9131da" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=19a563c56a" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=37b7b293cb" />
+  <link rel="manifest" href="/site.webmanifest?v=8e622b466b" />
+
+  
+
+
+
+  
+  <link rel="stylesheet" href="/assets/css/loopspring-theme.css?v=4138e18e53" />
+  <style>:root {
+    --font-display: 'Audiowide', 'Sora', sans-serif;
+    --font-heading: 'Sora', 'Inter', sans-serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-tech: 'Aldrich', 'Sora', sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }</style>
+
+  <script>document.documentElement.classList.add('ls-js-ready');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"LoopSpring International","legalName":"LoopSpring Technologies & Consultancy Pvt. Ltd.","url":"https://loopspringinternational.com/","description":"Descoperă cum poți conecta aplicațiile firmei și automatiza sarcinile repetitive. Consultă exemple de proiecte și cele șase direcții de formare IT.","logo":"https://loopspringinternational.com/assets/images/logo/loopspring-symbol.png","email":"connect@loopspringinternational.com","telephone":"+918438264512","@id":"https://loopspringinternational.com/#organization","alternateName":["LoopSpring","Loop Spring International"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"LoopSpring International","url":"https://loopspringinternational.com/ro/","inLanguage":"ro","description":"Descoperă cum poți conecta aplicațiile firmei și automatiza sarcinile repetitive. Consultă exemple de proiecte și cele șase direcții de formare IT.","@id":"https://loopspringinternational.com/ro/#website","publisher":{"@id":"https://loopspringinternational.com/#organization"},"alternateName":"LoopSpring"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://loopspringinternational.com/ro/"},{"@type":"ListItem","position":2,"name":"Proiecte","item":"https://loopspringinternational.com/ro/projects/"},{"@type":"ListItem","position":3,"name":"TenantCore · platformă SaaS pentru mai multe organizații","item":"https://loopspringinternational.com/ro/projects/tenantcore-saas-foundation/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"TenantCore · platformă SaaS pentru mai multe organizații · Concept de proiect | LoopSpring International","description":"Arhitectura SaaS de start gata de producție cu izolare a spațiului de lucru, invitații, coșuri SSO/OIDC, RBAC și trasee de audit.","url":"https://loopspringinternational.com/ro/projects/tenantcore-saas-foundation/","inLanguage":"ro","@id":"https://loopspringinternational.com/ro/projects/tenantcore-saas-foundation/#webpage","isPartOf":{"@id":"https://loopspringinternational.com/ro/#website"}}</script>
+<noscript><style>.ls-loader{display:none!important}[data-reveal]{opacity:1!important;transform:none!important}.ls-lang-switcher:focus-within .ls-lang-panel,.ls-lang-switcher:hover .ls-lang-panel{opacity:1;visibility:visible;pointer-events:auto}</style></noscript>
+  
+  
+</head>
+<body class="ls-body">
+  <a class="skip-link" href="#main-content">Plecare la conținutul principal</a>
+
+  
+  <div id="lsLoader" class="ls-loader" aria-hidden="true">
+    <img src="/assets/images/logo/loopspring-logo.png?v=22cb1c9638" alt="" width="162" height="40" class="ls-loader-logo" />
+    <div class="ls-loader-bar"></div>
+  </div>
+
+  
+
+  <div id="page" class="ls-site">
+    
+    <header class="ls-header" role="banner">
+      <div class="ls-header-inner">
+        <a href="/ro/" class="ls-logo-link" aria-label="LoopSpring International — Acasă">
+          <img src="/assets/images/logo/loopspring-logo.png?v=22cb1c9638" alt="LoopSpring International" class="ls-logo-full" width="130" height="32" />
+          <img src="/assets/images/logo/loopspring-symbol.png?v=a0f4f59d23" alt="LoopSpring International" class="ls-logo-symbol" width="32" height="32" />
+        </a>
+
+        <nav class="ls-desktop-nav" aria-label="Navigație primară">
+          <ul class="ls-nav-list"><li class="ls-nav-item">
+        <a href="/ro/" class="ls-nav-link">Acasă</a>
+      </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/ro/about/" class="ls-nav-link">Despre noi</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Despre noi">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/ro/about/#overview" class="ls-submenu-link" role="menuitem">Compania de ansamblu</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/about/#who-we-are" class="ls-submenu-link" role="menuitem">Cine suntem noi</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/about/#vision" class="ls-submenu-link" role="menuitem">Viziunea noastră</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/about/#mission" class="ls-submenu-link" role="menuitem">Misiunea noastră</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/about/#approach" class="ls-submenu-link" role="menuitem">Abordarea noastră</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/about/#values" class="ls-submenu-link" role="menuitem">Valorile noastre</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/about/#why-loopspring" class="ls-submenu-link" role="menuitem">De ce LoopSpring</a>
+      </li></ul>
+        </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/ro/services/" class="ls-nav-link">Servicii</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Servicii">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/ro/services/" class="ls-submenu-link" role="menuitem">Toate serviciile</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/services/custom-software-development/" class="ls-submenu-link" role="menuitem">Dezvoltare software la comandă</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/services/web-mobile-app-development/" class="ls-submenu-link" role="menuitem">Dezvoltare de aplicații web și mobile</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/services/ui-ux-product-design/" class="ls-submenu-link" role="menuitem">Design de produs digital și UX/UI</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/services/api-system-integration/" class="ls-submenu-link" role="menuitem">Integrarea sistemelor prin API</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/services/cloud-devops-infrastructure/" class="ls-submenu-link" role="menuitem">Infrastructură cloud și DevOps</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/services/legacy-system-modernization/" class="ls-submenu-link" role="menuitem">Modernizarea aplicațiilor existente</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/services/qa-automated-testing/" class="ls-submenu-link" role="menuitem">Asigurarea calității și testare automată</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/services/ai-workflow-automation/" class="ls-submenu-link" role="menuitem">Automatizarea proceselor cu IA</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/services/digital-marketing/" class="ls-submenu-link" role="menuitem">Marketing digital</a>
+      </li><li class="ls-submenu-item ls-has-sub" role="none">
+          <div class="ls-submenu-row">
+            <a href="/ro/solutions/" class="ls-submenu-link" role="menuitem">Soluții de afaceri</a>
+            <button type="button" class="ls-sub-toggle" aria-expanded="false" aria-label="Soluții de afaceri">
+              <svg class="ls-icon ls-caret-side" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="9 6 15 12 9 18"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l2" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/ro/solutions/mvp-to-scale-launchpad/" class="ls-submenu-link" role="menuitem">MVP-to-Scale lansare</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/solutions/operations-workflow-automation/" class="ls-submenu-link" role="menuitem">Operatii si fluxul de lucru</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/solutions/multi-region-cross-border-platforms/" class="ls-submenu-link" role="menuitem">Platforme multilaterale și transfrontaliere</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/solutions/legacy-rescue-stabilization/" class="ls-submenu-link" role="menuitem">Modernizarea aplicațiilor</a>
+      </li></ul>
+        </li></ul>
+        </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/ro/projects/" class="ls-nav-link is-active" aria-current="page">Proiecte</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Proiecte">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/ro/projects/" class="ls-submenu-link" role="menuitem">Toate proiectele</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/projects/#featured" class="ls-submenu-link" role="menuitem">Cuvânt cheie Blueprints</a>
+      </li><li class="ls-submenu-item ls-has-sub" role="none">
+          <div class="ls-submenu-row">
+            <a href="/ro/industries/" class="ls-submenu-link" role="menuitem">Industrii</a>
+            <button type="button" class="ls-sub-toggle" aria-expanded="false" aria-label="Industrii">
+              <svg class="ls-icon ls-caret-side" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="9 6 15 12 9 18"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l2" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/ro/industries/logistics-supply-chain/" class="ls-submenu-link" role="menuitem">Logistică și lanț de aprovizionare</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/industries/ecommerce-retail/" class="ls-submenu-link" role="menuitem">Comerţ electronic şi retail</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/industries/healthcare-wellness/" class="ls-submenu-link" role="menuitem">Sănătate &amp; Wellness</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/industries/finance-billing-systems/" class="ls-submenu-link" role="menuitem">Finanțe &amp; sisteme de facturare</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/industries/real-estate-construction/" class="ls-submenu-link" role="menuitem">Proprietăți și construcții</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/industries/education-edtech/" class="ls-submenu-link" role="menuitem">Educație &amp; EdTech</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/industries/hospitality-travel/" class="ls-submenu-link" role="menuitem">Ospitalitate &amp; Călătorie</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/industries/saas-tech-startups/" class="ls-submenu-link" role="menuitem">SaaS &amp; Tehnologie Startup</a>
+      </li></ul>
+        </li></ul>
+        </li><li class="ls-nav-item">
+        <a href="/ro/testimonials/" class="ls-nav-link">Testimoniale</a>
+      </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/ro/expansion/" class="ls-nav-link">Extindere</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Extindere">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/ro/expansion/" class="ls-submenu-link" role="menuitem">Pachetul global</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/expansion/international-agencies/" class="ls-submenu-link" role="menuitem">Agenţii internaţionale</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/expansion/strategic-partnerships/" class="ls-submenu-link" role="menuitem">Parteneriate strategice</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/careers/" class="ls-submenu-link" role="menuitem">Cariere</a>
+      </li></ul>
+        </li><li class="ls-nav-item ls-has-dropdown" data-nav-dropdown>
+          <div class="ls-nav-row">
+            <a href="/ro/training-lab/" class="ls-nav-link">Cursuri</a>
+            <button type="button" class="ls-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Cursuri">
+              <svg class="ls-icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l1" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/ro/training-lab/" class="ls-submenu-link" role="menuitem">Laboratorul de pregătire a studiilor</a>
+      </li><li class="ls-submenu-item ls-has-sub" role="none">
+          <div class="ls-submenu-row">
+            <a href="/ro/training-lab/#tracks" class="ls-submenu-link" role="menuitem">Programe de formare</a>
+            <button type="button" class="ls-sub-toggle" aria-expanded="false" aria-label="Programe de formare">
+              <svg class="ls-icon ls-caret-side" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="9 6 15 12 9 18"/></svg>
+            </button>
+          </div>
+          <ul class="ls-submenu ls-submenu-l2" role="menu"><li class="ls-submenu-item" role="none">
+        <a href="/ro/training-lab/full-stack-web-engineering/" class="ls-submenu-link" role="menuitem">Inginerie web full-stack</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/training-lab/mobile-app-development/" class="ls-submenu-link" role="menuitem">Dezvoltarea aplicațiilor mobile</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/training-lab/backend-apis-database-architecture/" class="ls-submenu-link" role="menuitem">Managementul datelor și integrarea</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/training-lab/ui-ux-product-systems/" class="ls-submenu-link" role="menuitem">UI/UX și sistemele de produse</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/training-lab/qa-testing-automation/" class="ls-submenu-link" role="menuitem">QA, testare și automatizare</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/training-lab/ai-workflow-automation/" class="ls-submenu-link" role="menuitem">Curs de automatizare a fluxurilor de lucru cu IA</a>
+      </li></ul>
+        </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/training-lab/#journey" class="ls-submenu-link" role="menuitem">Călătoria învățării</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/training-lab/#apply" class="ls-submenu-link" role="menuitem">Aplicații Cohort</a>
+      </li><li class="ls-submenu-item" role="none">
+        <a href="/ro/training-lab/#faqs" class="ls-submenu-link" role="menuitem">Întrebări frecvente</a>
+      </li></ul>
+        </li></ul>
+        </nav>
+
+        <div class="ls-header-right">
+          
+  <div class="ls-lang-switcher" data-lang-switcher>
+    <button type="button" class="ls-lang-trigger" data-lang-toggle aria-expanded="false" aria-labelledby="ls-current-lang ls-lang-title">
+      <span id="ls-lang-title" class="ls-visually-hidden">Limbă</span>
+      <span id="ls-current-lang"><span class="ls-lang-code">RO</span><span class="ls-lang-trigger-name"><span class="ls-lang-native">română</span></span></span>
+      <svg class="ls-icon ls-lang-caret" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="ls-lang-panel" data-lang-panel role="region" aria-label="Limbă">
+      <div class="ls-lang-search-wrap">
+        <span class="ls-lang-search-icon"><svg class="ls-icon " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg></span>
+        <input type="search" class="ls-lang-search" data-lang-search placeholder="Limbajul căutării..." aria-label="Limbajul căutării...">
+      </div>
+      <div class="ls-lang-list"><a href="/en/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="en" data-lang-haystack="English English en Latin">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">English</span>
+          <span class="ls-lang-sub">English · EN</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/ar/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="ar" data-lang-haystack="Arabic العربية ar Arabic">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">العربية</span>
+          <span class="ls-lang-sub">Arabic · AR</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/es/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="es" data-lang-haystack="Spanish Español es Latin">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Español</span>
+          <span class="ls-lang-sub">Spanish · ES</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/pt/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="pt" data-lang-haystack="Portuguese português pt Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">português</span>
+          <span class="ls-lang-sub">Portuguese · PT</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/fr/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="fr" data-lang-haystack="French Français fr Latin">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Français</span>
+          <span class="ls-lang-sub">French · FR</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/tr/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="tr" data-lang-haystack="Turkish Türkçe tr Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Türkçe</span>
+          <span class="ls-lang-sub">Turkish · TR</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/ms/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="ms" data-lang-haystack="Malay Melayu ms Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Melayu</span>
+          <span class="ls-lang-sub">Malay · MS</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/lt/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="lt" data-lang-haystack="Lithuanian lietuvių lt Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">lietuvių</span>
+          <span class="ls-lang-sub">Lithuanian · LT</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/lv/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="lv" data-lang-haystack="Latvian latviešu lv Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">latviešu</span>
+          <span class="ls-lang-sub">Latvian · LV</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/id/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="id" data-lang-haystack="Indonesian Indonesia id Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Indonesia</span>
+          <span class="ls-lang-sub">Indonesian · ID</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/vi/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="vi" data-lang-haystack="Vietnamese Tiếng Việt vi Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Tiếng Việt</span>
+          <span class="ls-lang-sub">Vietnamese · VI</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/th/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="th" data-lang-haystack="Thai ไทย th Thai">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">ไทย</span>
+          <span class="ls-lang-sub">Thai · TH</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/fil/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="fil" data-lang-haystack="Filipino Filipino fil Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Filipino</span>
+          <span class="ls-lang-sub">Filipino · FIL</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/si/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="si" data-lang-haystack="Sinhala සිංහල si Sinh">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">සිංහල</span>
+          <span class="ls-lang-sub">Sinhala · SI</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/km/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="km" data-lang-haystack="Khmer ខ្មែរ km Khmr">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">ខ្មែរ</span>
+          <span class="ls-lang-sub">Khmer · KM</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/lo/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="lo" data-lang-haystack="Lao ລາວ lo Laoo">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">ລາວ</span>
+          <span class="ls-lang-sub">Lao · LO</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/mn/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="mn" data-lang-haystack="Mongolian монгол mn Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">монгол</span>
+          <span class="ls-lang-sub">Mongolian · MN</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/kk/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="kk" data-lang-haystack="Kazakh қазақ тілі kk Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">қазақ тілі</span>
+          <span class="ls-lang-sub">Kazakh · KK</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/uz/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="uz" data-lang-haystack="Uzbek o‘zbek uz Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">o‘zbek</span>
+          <span class="ls-lang-sub">Uzbek · UZ</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/ru/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="ru" data-lang-haystack="Russian русский ru Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">русский</span>
+          <span class="ls-lang-sub">Russian · RU</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/ky/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="ky" data-lang-haystack="Kyrgyz кыргызча ky Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">кыргызча</span>
+          <span class="ls-lang-sub">Kyrgyz · KY</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/ro/projects/tenantcore-saas-foundation/" class="ls-lang-option is-active" data-lang-item data-lang-code="ro" data-lang-haystack="Romanian română ro Latn" aria-current="true">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">română</span>
+          <span class="ls-lang-sub">Romanian · RO</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-current">activă</span></a><a href="/bg/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="bg" data-lang-haystack="Bulgarian български bg Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">български</span>
+          <span class="ls-lang-sub">Bulgarian · BG</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/sr/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="sr" data-lang-haystack="Serbian српски sr Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">српски</span>
+          <span class="ls-lang-sub">Serbian · SR</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/bs/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="bs" data-lang-haystack="Bosnian bosanski bs Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">bosanski</span>
+          <span class="ls-lang-sub">Bosnian · BS</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/sq/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="sq" data-lang-haystack="Albanian shqip sq Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">shqip</span>
+          <span class="ls-lang-sub">Albanian · SQ</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/mk/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="mk" data-lang-haystack="Macedonian македонски mk Cyrl">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">македонски</span>
+          <span class="ls-lang-sub">Macedonian · MK</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/ka/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="ka" data-lang-haystack="Georgian ქართული ka Geor">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">ქართული</span>
+          <span class="ls-lang-sub">Georgian · KA</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/hy/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="hy" data-lang-haystack="Armenian հայերեն hy Armn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">հայերեն</span>
+          <span class="ls-lang-sub">Armenian · HY</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/az/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="az" data-lang-haystack="Azerbaijani azərbaycan az Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">azərbaycan</span>
+          <span class="ls-lang-sub">Azerbaijani · AZ</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/sw/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="sw" data-lang-haystack="Swahili Kiswahili sw Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Kiswahili</span>
+          <span class="ls-lang-sub">Swahili · SW</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/am/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="am" data-lang-haystack="Amharic አማርኛ am Ethi">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">አማርኛ</span>
+          <span class="ls-lang-sub">Amharic · AM</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a><a href="/nl/projects/tenantcore-saas-foundation/" class="ls-lang-option" data-lang-item data-lang-code="nl" data-lang-haystack="Dutch Nederlands nl Latn">
+      <span class="ls-lang-option-main">
+        <span class="ls-lang-option-text">
+          <span class="ls-lang-native">Nederlands</span>
+          <span class="ls-lang-sub">Dutch · NL</span>
+        </span>
+      </span>
+      <span class="ls-lang-badge is-preview">Previzualizare</span></a></div>
+      <div class="ls-lang-foot">Schimbă limbile pentru a citi această pagină. Traduceri marcate ca previziuni sunt în curs de revizuire.</div>
+    </div>
+  </div>
+          <button type="button" class="ls-hamburger" data-mb-open aria-expanded="false" aria-controls="lsMobileDrawer" aria-label="Meniu">
+            <svg class="ls-icon " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="ls-main">
+      
+  <section class="ls-hero">
+    <div class="ls-hero-grid-pattern" aria-hidden="true"></div>
+    <div class="ls-container ls-hero-inner is-compact">
+      <nav class="ls-breadcrumb" aria-label="Breadcrumbă">
+          <a href="/ro/">Acasă</a><span aria-hidden="true">/</span><a href="/ro/projects/">Proiecte</a><span aria-hidden="true">/</span><span aria-current="page" style="color:var(--ls-navy);font-weight:600;">TenantCore · platformă SaaS pentru mai multe organizații</span>
+        </nav>
+      <div class="ls-hero-badge">PRJ-17 · Platforma de operațiuni</div>
+      <h1 class="ls-hero-title">
+        <span class="ls-text-gradient">TenantCore · platformă SaaS pentru mai multe organizații</span>
+        
+      </h1>
+      <div class="mb-3"><span class="ls-pill ls-pill-cyan">Concept de proiect</span></div>
+      <p class="ls-hero-subtitle">Arhitectura SaaS de start gata de producție cu izolare a spațiului de lucru, invitații, coșuri SSO/OIDC, RBAC și trasee de audit.</p>
+      
+  
+    </div>
+  </section>
+            <section class="ls-section">
+              <div class="ls-container">
+                <div class="mb-5"><div class="ls-notice-bar"><strong>Concept de proiect</strong> · Explorați cum proiectarea propusă conectează sarcinile de zi cu zi cu obiectivele de afaceri.</div><details class="ls-faq-item" style="margin-top:12px"><summary style="cursor:pointer;font-weight:600;padding:12px 0">Întrebări frecvente · Concept de proiect</summary><div class="ls-faq-body">Cele 20 de proiecte ilustrează soluții software posibile. Nu reprezintă implementări sau rezultate reale ale clienților.</div></details></div>
+
+                <div style="border-radius:var(--ls-radius-lg);overflow:hidden;border:1px solid var(--ls-border);margin-bottom:48px;max-height:460px;">
+                  <img width="1200" height="690" src="/assets/images/photos/tenantcore-saas-foundation.webp" srcset="/assets/images/photos/tenantcore-saas-foundation-sm.webp 640w, /assets/images/photos/tenantcore-saas-foundation.webp 1200w" sizes="(max-width: 1240px) 100vw, 1200px" alt="TenantCore · platformă SaaS pentru mai multe organizații — SaaS &amp; Tehnologie Startup" decoding="async" fetchpriority="high" style="width:100%;height:100%;object-fit:cover;max-height:460px;display:block;" />
+                </div>
+
+                <div class="ls-cs-layout">
+                  <aside class="ls-cs-toc" aria-label="Secțiuni de studiu de caz">
+                    <div class="ls-cs-toc-title">Conținutul studiului de caz</div>
+                    <ul>
+                      <li><a href="#cs-intro">A. Introducere</a></li>
+                      <li><a href="#cs-background">B. Fondul de proiect</a></li>
+                      <li><a href="#cs-challenges">C. Priorități de design</a></li>
+                      <li><a href="#cs-objectives">D. Obiectivele proiectului</a></li>
+                      <li><a href="#cs-solution">E. Soluţie completă</a></li>
+                      <li><a href="#cs-modules">F. Module și caracteristici</a></li>
+                      <li><a href="#cs-workflows">G. fluxurile de lucru ale utilizatorilor</a></li>
+                      <li><a href="#cs-roles">H. Role și permisiuni</a></li>
+                      <li><a href="#cs-benefits">I. Beneficiile de afaceri</a></li>
+                      <li><a href="#cs-usecases">J. Utilizarea cazurilor</a></li>
+                      <li><a href="#cs-related">K. Capacități conexe</a></li>
+                      <li><a href="#cs-conclusion">L. Conclusie</a></li>
+                    </ul>
+                  </aside>
+
+                  <div>
+                    
+                    <section id="cs-intro" class="ls-cs-section">
+                      <div class="ls-cs-num">Secțiunea A</div>
+                      <h2 class="ls-cs-heading">Introducere proiectului</h2>
+                      <p class="ls-cs-prose">TenantCore Multi-Tenant SaaS Kit este un plan de referință pentru spațiul de lucru și guvernare, care ilustrează modul în care produsele B2B organizează spații de lucru separate pentru clienți, invitații de echipă, permisiuni de rol și trasee de audit administrativ.</p>
+                      <div class="ls-cs-facts">
+                        <div>
+                          <div class="ls-cs-fact-label">Utilizatori intenționați</div>
+                          <div class="ls-cs-fact-value">Proprietarii de spațiu de lucru, administratorii de echipă, liderii operațiunilor de produs și cumpărătorii de întreprinderi conștienți de securitate.</div>
+                        </div>
+                        <div>
+                          <div class="ls-cs-fact-label">Obiectivul de afaceri</div>
+                          <div class="ls-cs-fact-value">Creați o separare organizativă curată și o guvernanță transparentă a autorizațiilor înainte de a dezvolta un produs de software B2B.</div>
+                        </div>
+                        <div>
+                          <div class="ls-cs-fact-label">Contextul de afaceri</div>
+                          <div class="ls-cs-fact-value">Izolarea spațiului de lucru, echiparea pe bord, controlul accesului pe rol și vizibilitatea auditului de securitate.</div>
+                        </div>
+                      </div>
+                    </section>
+
+                    
+                    <section id="cs-background" class="ls-cs-section">
+                      <div class="ls-cs-num">Secțiunea B</div>
+                      <h2 class="ls-cs-heading">fundal proiect</h2>
+                      <p class="ls-cs-prose">Companiile de software de creștere servesc organizațiile cu echipe și responsabilități diferite.Fiecare client are nevoie de control asupra propriului său spațiu de lucru.</p>
+                    </section>
+
+                    
+                    <section id="cs-challenges" class="ls-cs-section">
+                      <div class="ls-cs-num">Secțiunea C</div>
+                      <h2 class="ls-cs-heading">Priorități de design</h2>
+                      <div class="ls-cs-challenge-list">
+                        <div class="ls-cs-challenge-item">
+                              <h3>Niveluri de acces</h3>
+                              <p>Define permisiuni pentru fiecare responsabilitate.</p>
+                            </div><div class="ls-cs-challenge-item">
+                              <h3>Noi membri</h3>
+                              <p>Invitați colegii direct la echipa corespunzătoare.</p>
+                            </div><div class="ls-cs-challenge-item">
+                              <h3>Identitatea spațiului de lucru</h3>
+                              <p>Spuneți utilizatorilor în ce organizație lucrează.</p>
+                            </div><div class="ls-cs-challenge-item">
+                              <h3>Istoria activităţii</h3>
+                              <p>Înregistrează modificări importante pentru administratorii să revizuiască.</p>
+                            </div>
+                      </div>
+                    </section>
+
+                    
+                    <section id="cs-objectives" class="ls-cs-section">
+                      <div class="ls-cs-num">Secțiunea D</div>
+                      <h2 class="ls-cs-heading">Obiectivele proiectului</h2>
+                      <ul class="ls-check-list">
+                        <li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><span>Păstrați datele și membrii fiecărei organizații clienți strict separate.</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><span>Oferă o matrice de permisiune clară, citită de om, adaptată rolurilor reale.</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><span>Faceți invitații, schimbări și offboarding colegii de echipă rapid și în siguranță.</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><span>menținerea unei istorii imutabile a unor schimbări administrative sensibile.</span></li>
+                      </ul>
+                    </section>
+
+                    
+                    <section id="cs-solution" class="ls-cs-section">
+                      <div class="ls-cs-num">Secţiunea E</div>
+                      <h2 class="ls-cs-heading">Soluție completă explicare</h2>
+                      <p class="ls-cs-prose">În TenantCore, fiecare funcție se aplică spațiului de lucru activ. Proprietarii invită colegi în funcție de rol, verifică sesiunile și invitațiile într-un singur loc și consultă istoricul cronologic al modificărilor aduse permisiunilor și setărilor.</p>
+                    </section>
+
+                    
+                    <section id="cs-modules" class="ls-cs-section">
+                      <div class="ls-cs-num">Secțiunea F</div>
+                      <h2 class="ls-cs-heading">Module și caracteristici detaliate</h2>
+                      <div>
+                        <article class="ls-cs-module">
+                              <div class="font-mono-meta" style="color:var(--ls-blue-dark);font-weight:600;padding-top:4px;">Modulul 01</div>
+                              <div>
+                                <h3 style="font-size:1.18rem;font-weight:600;margin-bottom:6px;">Cuvânt cheie: Workspace &amp; Team Switcher</h3>
+                                <p style="font-size:15px;color:var(--ls-navy);margin-bottom:8px;"><strong>Scopul este:</strong> Lăsați utilizatorii multi-account să se miște în siguranță între organizații.</p>
+                                <p style="font-size:14.8px;line-height:1.68;color:var(--ls-muted);margin:0;">Dispun de indicatori clari de spațiu activ care previne editarea accidentală în contul greșit.</p>
+                                <div class="ls-cs-module-meta">
+                                  <div><strong>Cine îl foloseşte:</strong> Membrii și consultanții multi-workspace.</div>
+                                  <div><strong>Se conectează cu:</strong> Scopul este de a vizualiza toate înregistrările și navigația curate.</div>
+                                  <div style="grid-column:1 / -1;"><strong>Valorile de afaceri:</strong> Previne confuzia și erorile de conturi.</div>
+                                </div>
+                              </div>
+                            </article><article class="ls-cs-module">
+                              <div class="font-mono-meta" style="color:var(--ls-blue-dark);font-weight:600;padding-top:4px;">Modul 02</div>
+                              <div>
+                                <h3 style="font-size:1.18rem;font-weight:600;margin-bottom:6px;">Matrică de rol și permisiune</h3>
+                                <p style="font-size:15px;color:var(--ls-navy);margin-bottom:8px;"><strong>Scopul este:</strong> Translate limitele accesului în permisiuni înțelepte.</p>
+                                <p style="font-size:14.8px;line-height:1.68;color:var(--ls-muted);margin:0;">Define capacitățile proprietarului, administratorului, editorului și vizualizatorului în module.</p>
+                                <div class="ls-cs-module-meta">
+                                  <div><strong>Cine îl foloseşte:</strong> Proprietarii spaţiului de lucru.</div>
+                                  <div><strong>Se conectează cu:</strong> Gestiona vizibilitatea prin invitații, facturare și viziuni de audit.</div>
+                                  <div style="grid-column:1 / -1;"><strong>Valorile de afaceri:</strong> Suport pentru accesul minim-privat fără setări complexe.</div>
+                                </div>
+                              </div>
+                            </article><article class="ls-cs-module">
+                              <div class="font-mono-meta" style="color:var(--ls-blue-dark);font-weight:600;padding-top:4px;">Modul 03</div>
+                              <div>
+                                <h3 style="font-size:1.18rem;font-weight:600;margin-bottom:6px;">Invitare &amp; Onboarding Flow</h3>
+                                <p style="font-size:15px;color:var(--ls-navy);margin-bottom:8px;"><strong>Scopul este:</strong> Bine ați venit cu noi membri ai echipei în mod liniștit și sigur.</p>
+                                <p style="font-size:14.8px;line-height:1.68;color:var(--ls-muted);margin:0;">Trimite invitații expirante, urmărește starea în așteptare și susține revocarea instant.</p>
+                                <div class="ls-cs-module-meta">
+                                  <div><strong>Cine îl foloseşte:</strong> Administratorilor şi noilor membri.</div>
+                                  <div><strong>Se conectează cu:</strong> Actualizări de securitate de audit înregistrare pe acceptare, transfer, sau revocare.</div>
+                                  <div style="grid-column:1 / -1;"><strong>Valorile de afaceri:</strong> Accelerează adoptarea echipei sigure.</div>
+                                </div>
+                              </div>
+                            </article><article class="ls-cs-module">
+                              <div class="font-mono-meta" style="color:var(--ls-blue-dark);font-weight:600;padding-top:4px;">Modulul 04</div>
+                              <div>
+                                <h3 style="font-size:1.18rem;font-weight:600;margin-bottom:6px;">Securitate de audit</h3>
+                                <p style="font-size:15px;color:var(--ls-navy);margin-bottom:8px;"><strong>Scopul este:</strong> asigură responsabilitatea transparentă pentru schimbările sensibile.</p>
+                                <p style="font-size:14.8px;line-height:1.68;color:var(--ls-muted);margin:0;">Înregistrarea actualizărilor de rol, eliminările membrilor, editările setărilor spațiului de lucru și detaliile actorului timestamped.</p>
+                                <div class="ls-cs-module-meta">
+                                  <div><strong>Cine îl foloseşte:</strong> Auditori de securitate și proprietari de spații de lucru.</div>
+                                  <div><strong>Se conectează cu:</strong> Capturează acțiunile administrative în toate modulele de guvernanță.</div>
+                                  <div style="grid-column:1 / -1;"><strong>Valorile de afaceri:</strong> Răspundeți întrebările guvernamentale ale cumpărătorului în mod clar și precis.</div>
+                                </div>
+                              </div>
+                            </article>
+                      </div>
+                    </section>
+
+                    
+                    <section id="cs-workflows" class="ls-cs-section">
+                      <div class="ls-cs-num">Secțiunea G</div>
+                      <h2 class="ls-cs-heading">Călătoriile și fluxurile de lucru</h2>
+                      <div class="ls-cs-workflow">
+                            <h3>Echipa de bord</h3>
+                            <ol><li>Administratorul intră în e-mail și selectează rolul intenționat.</li><li>Invitarea pe termen lung apare în directorul echipei până când este acceptată.</li><li>Membrul acceptat intră numai în spațiul de lucru alocat cu permisiuni exacte.</li></ol>
+                          </div><div class="ls-cs-workflow">
+                            <h3>Acces la offboarding</h3>
+                            <ol><li>Administratorul revocă accesul la membrii de la plecare.</li><li>Drepturile la spațiul de lucru activ se termină imediat, în timp ce jurnalele istorice de audit rămân intact.</li></ol>
+                          </div>
+                    </section>
+
+                    
+                    <section id="cs-roles" class="ls-cs-section">
+                      <div class="ls-cs-num">Secțiunea H</div>
+                      <h2 class="ls-cs-heading">Roluri și permisiuni ale utilizatorilor</h2>
+                      <div style="overflow-x:auto;">
+                        <table class="ls-cs-roles">
+                          <thead>
+                            <tr>
+                              <th>Rolul</th>
+                              <th>Responsabilități și acces disponibil</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                                  <td style="font-weight:600;color:var(--ls-navy);white-space:nowrap;">Proprietarul spațiului de lucru</td>
+                                  <td style="color:var(--ls-muted);">Gestionarea completă a setărilor spațiului de lucru, transferului de proprietate, rolurilor și înregistrărilor de audit.</td>
+                                </tr><tr>
+                                  <td style="font-weight:600;color:var(--ls-navy);white-space:nowrap;">Administrator</td>
+                                  <td style="color:var(--ls-muted);">Gestiona invitațiile de echipă, rolurile standard ale membrilor și setările operaționale.</td>
+                                </tr><tr>
+                                  <td style="font-weight:600;color:var(--ls-navy);white-space:nowrap;">Membru / Vizualizator</td>
+                                  <td style="color:var(--ls-muted);">Lucrați în cadrul autorizațiilor atribuite fără a schimba guvernanța organizațională.</td>
+                                </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+
+                    
+                    <section id="cs-benefits" class="ls-cs-section">
+                      <div class="ls-cs-num">Secțiunea I</div>
+                      <h2 class="ls-cs-heading">Beneficiile de afaceri</h2>
+                      <ul class="ls-check-list">
+                        <li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="5 12.5 9.5 17 19 7"/></svg><span>Separația curată a organizațiilor clienților de la ziua a unu.</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="5 12.5 9.5 17 19 7"/></svg><span>Riscul mai mic de erori administrative accidentale prin roluri de minus-privată clare.</span></li><li><svg class="ls-icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="5 12.5 9.5 17 19 7"/></svg><span>Auditabilitatea transparentă susține încrederea cumpărătorilor.</span></li>
+                      </ul>
+                    </section>
+
+                    
+                    <section id="cs-usecases" class="ls-cs-section">
+                      <div class="ls-cs-num">Secțiunea J</div>
+                      <h2 class="ls-cs-heading">cazuri de utilizare practică</h2>
+                      <ul class="ls-check-list">
+                        <li><svg class="ls-icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg><span>Produsele de software B2B servesc clienții corporativi multi-team.</span></li><li><svg class="ls-icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg><span>Agenţii şi consultanţe care administrează spaţii de lucru distincte pentru clienţi.</span></li>
+                      </ul>
+                    </section>
+
+                    
+                    <section id="cs-related" class="ls-cs-section">
+                      <div class="ls-cs-num">Secțiunea K</div>
+                      <h2 class="ls-cs-heading">Funcții LoopSpring conexe</h2>
+                      <div class="d-flex flex-wrap gap-2 mb-3">
+                        <a href="/ro/industries/saas-tech-startups/" class="ls-pill ls-pill-teal" style="text-decoration:none;">SaaS &amp; Tehnologie Startup</a>
+                        <a href="/ro/services/custom-software-development/" class="ls-pill ls-pill-cyan" style="text-decoration:none;">Dezvoltare software la comandă</a><a href="/ro/services/cloud-devops-infrastructure/" class="ls-pill ls-pill-cyan" style="text-decoration:none;">Infrastructură cloud și DevOps</a><a href="/ro/services/qa-automated-testing/" class="ls-pill ls-pill-cyan" style="text-decoration:none;">Asigurarea calității și testare automată</a>
+                      </div>
+                      <p class="ls-cs-prose">Organizațiile care consideră fluxuri de lucru operaționale similare pot explora cum aceste capacități se combină sub un singur angajament de inginerie.</p>
+                    </section>
+
+                    
+                    <section id="cs-conclusion" class="ls-cs-section">
+                      <div class="ls-cs-conclusion">
+                        <div class="ls-cs-num">Secțiunea L</div>
+                        <h2 class="ls-cs-heading" style="margin-bottom:10px;">Conclusiunea proiectului</h2>
+                        <p class="ls-cs-prose" style="color:var(--ls-navy);margin-bottom:20px;">TenantCore este un exemplu de guvernare liniștită și de încredere B2B – făcând echipele ușor de gestionat și permisiunile ușor de verificat.</p>
+                        <a href="/ro/contact/" class="ls-btn-primary">Contact</a>
+                      </div>
+
+                      <div class="ls-cs-related-nav">
+                        <a href="/ro/projects/itinerarycraft-guest-portal/" class="ls-cs-related-link">
+                          <span class="font-mono-meta" style="color:var(--ls-teal-dark);font-size:11px;">Articolul precedentBlueprint</span>
+                          <span style="font-family:var(--font-heading);font-weight:600;color:var(--ls-navy);">ItineraryCraft · ghid de călătorie pentru oaspeți</span>
+                        </a>
+                        <a href="/ro/projects/docpilot-support-copilot/" class="ls-cs-related-link" style="text-align:end;">
+                          <span class="font-mono-meta" style="color:var(--ls-blue-dark);font-size:11px;">Următorul Blueprint</span>
+                          <span style="font-family:var(--font-heading);font-weight:600;color:var(--ls-navy);">DocPilot · trierea cererilor de asistență</span>
+                        </a>
+                      </div>
+                    </section>
+                  </div>
+                </div>
+              </div>
+            </section>
+    </main>
+
+    
+    <footer class="ls-footer" role="contentinfo">
+      <div class="ls-container">
+        <div class="ls-footer-top">
+          <div class="ls-footer-brand">
+            <a href="/ro/" class="ls-footer-logo" aria-label="LoopSpring International">
+              <img src="/assets/images/logo/loopspring-logo.png?v=22cb1c9638" alt="LoopSpring International" width="176" height="36" />
+            </a>
+            <div class="ls-footer-brand-rule" aria-hidden="true"></div>
+            <p class="ls-footer-desc">Dezvoltăm software care ajută echipa dumneavoastră să ofere servicii mai bune clienților, să simplifice activitățile zilnice și să intre pe piețe noi.</p>
+            <a class="ls-enquiry-email" dir="ltr" href="mailto:connect@loopspringinternational.com">connect@loopspringinternational.com</a>
+<a class="ls-enquiry-email" dir="ltr" href="tel:+918438264512">+91 84382 64512</a>
+            <p class="ls-footer-legal">LoopSpring Technologies &amp; Consultancy Pvt. Ltd.</p>
+          </div>
+
+          <div class="ls-footer-cols">
+            
+      <div class="ls-footer-col">
+        <h3 class="ls-footer-heading">Compania</h3>
+        <ul class="ls-footer-list">
+          <li><a href="/ro/about/">Despre noi</a></li><li><a href="/ro/services/">Servicii</a></li><li><a href="/ro/projects/">Proiecte</a></li><li><a href="/ro/expansion/">Extindere</a></li><li><a href="/ro/training-lab/">Cursuri</a></li><li><a href="/ro/contact/">Contact</a></li>
+        </ul>
+      </div>
+      <div class="ls-footer-col">
+        <h3 class="ls-footer-heading">Servicii</h3>
+        <ul class="ls-footer-list">
+          <li><a href="/ro/services/custom-software-development/">Dezvoltare software la comandă</a></li><li><a href="/ro/services/web-mobile-app-development/">Dezvoltare de aplicații web și mobile</a></li><li><a href="/ro/services/ui-ux-product-design/">Design de produs digital și UX/UI</a></li><li><a href="/ro/services/api-system-integration/">Integrarea sistemelor prin API</a></li><li><a href="/ro/services/cloud-devops-infrastructure/">Infrastructură cloud și DevOps</a></li><li><a href="/ro/services/legacy-system-modernization/">Modernizarea aplicațiilor existente</a></li><li><a href="/ro/services/qa-automated-testing/">Asigurarea calității și testare automată</a></li><li><a href="/ro/services/ai-workflow-automation/">Automatizarea proceselor cu IA</a></li><li><a href="/ro/services/digital-marketing/">Marketing digital</a></li>
+        </ul>
+      </div>
+      <div class="ls-footer-col">
+        <h3 class="ls-footer-heading">oportunități</h3>
+        <ul class="ls-footer-list">
+          <li><a href="/ro/expansion/strategic-partnerships/">Parteneriate internaționale</a></li><li><a href="/ro/expansion/international-agencies/">Numiri agenție</a></li><li><a href="/ro/careers/">Cariere</a></li><li><a href="/ro/training-lab/">Oportunități de formare</a></li>
+        </ul>
+      </div>
+            <div class="ls-footer-col">
+              <h3 class="ls-footer-heading">Conectare</h3>
+              <div class="ls-social-row"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ls-footer-bottom">
+          <span>© 2026 LoopSpring International. Toate drepturile sunt rezervate.</span>
+          <button type="button" class="ls-footer-top-btn action-go-top">
+            <span>Înapoi la top</span>
+            <svg class="ls-icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="6 11 12 5 18 11"/></svg>
+          </button>
+        </div>
+
+        <div class="ls-footer-watermark" aria-hidden="true">LOOPSPRING</div>
+      </div>
+    </footer>
+
+    
+    <div class="ls-mb-backdrop" data-mb-backdrop hidden></div>
+    <aside id="lsMobileDrawer" class="ls-mb-drawer" role="dialog" aria-modal="true" aria-label="Meniu" hidden>
+      <div class="ls-mb-head">
+        <a href="/ro/" class="ls-logo-link" aria-label="LoopSpring International">
+          <img src="/assets/images/logo/loopspring-symbol.png?v=a0f4f59d23" alt="LoopSpring International" width="30" height="30" style="height:30px;width:30px;object-fit:contain;" />
+        </a>
+        <button type="button" class="ls-mb-close" data-mb-close aria-label="apropiat">
+          <svg class="ls-icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+          <span>apropiat</span>
+        </button>
+      </div>
+      <nav class="ls-mb-body" aria-label="Navigarea mobilă">
+        <ul class="ls-mb-list"><li class="ls-mb-item"><a href="/ro/" class="ls-mb-link">Acasă</a></li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/ro/about/" class="ls-mb-link">Despre noi</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-1" aria-expanded="false" aria-controls="mb-sec-1" aria-label="Despre noi">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-1" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/ro/about/#overview" class="ls-mb-sublink">Compania de ansamblu</a></li><li class="ls-mb-subitem"><a href="/ro/about/#who-we-are" class="ls-mb-sublink">Cine suntem noi</a></li><li class="ls-mb-subitem"><a href="/ro/about/#vision" class="ls-mb-sublink">Viziunea noastră</a></li><li class="ls-mb-subitem"><a href="/ro/about/#mission" class="ls-mb-sublink">Misiunea noastră</a></li><li class="ls-mb-subitem"><a href="/ro/about/#approach" class="ls-mb-sublink">Abordarea noastră</a></li><li class="ls-mb-subitem"><a href="/ro/about/#values" class="ls-mb-sublink">Valorile noastre</a></li><li class="ls-mb-subitem"><a href="/ro/about/#why-loopspring" class="ls-mb-sublink">De ce LoopSpring</a></li></ul>
+          </div>
+        </li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/ro/services/" class="ls-mb-link">Servicii</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-2" aria-expanded="false" aria-controls="mb-sec-2" aria-label="Servicii">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-2" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/ro/services/" class="ls-mb-sublink">Toate serviciile</a></li><li class="ls-mb-subitem"><a href="/ro/services/custom-software-development/" class="ls-mb-sublink">Dezvoltare software la comandă</a></li><li class="ls-mb-subitem"><a href="/ro/services/web-mobile-app-development/" class="ls-mb-sublink">Dezvoltare de aplicații web și mobile</a></li><li class="ls-mb-subitem"><a href="/ro/services/ui-ux-product-design/" class="ls-mb-sublink">Design de produs digital și UX/UI</a></li><li class="ls-mb-subitem"><a href="/ro/services/api-system-integration/" class="ls-mb-sublink">Integrarea sistemelor prin API</a></li><li class="ls-mb-subitem"><a href="/ro/services/cloud-devops-infrastructure/" class="ls-mb-sublink">Infrastructură cloud și DevOps</a></li><li class="ls-mb-subitem"><a href="/ro/services/legacy-system-modernization/" class="ls-mb-sublink">Modernizarea aplicațiilor existente</a></li><li class="ls-mb-subitem"><a href="/ro/services/qa-automated-testing/" class="ls-mb-sublink">Asigurarea calității și testare automată</a></li><li class="ls-mb-subitem"><a href="/ro/services/ai-workflow-automation/" class="ls-mb-sublink">Automatizarea proceselor cu IA</a></li><li class="ls-mb-subitem"><a href="/ro/services/digital-marketing/" class="ls-mb-sublink">Marketing digital</a></li><li class="ls-mb-subitem">
+          <div class="ls-mb-subrow">
+            <a href="/ro/solutions/" class="ls-mb-sublink">Soluții de afaceri</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-2-10" aria-expanded="false" aria-controls="mb-sec-2-10" aria-label="Soluții de afaceri">
+              <svg class="ls-icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-2-10" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/ro/solutions/mvp-to-scale-launchpad/" class="ls-mb-sublink">MVP-to-Scale lansare</a></li><li class="ls-mb-subitem"><a href="/ro/solutions/operations-workflow-automation/" class="ls-mb-sublink">Operatii si fluxul de lucru</a></li><li class="ls-mb-subitem"><a href="/ro/solutions/multi-region-cross-border-platforms/" class="ls-mb-sublink">Platforme multilaterale și transfrontaliere</a></li><li class="ls-mb-subitem"><a href="/ro/solutions/legacy-rescue-stabilization/" class="ls-mb-sublink">Modernizarea aplicațiilor</a></li></ul>
+          </div>
+        </li></ul>
+          </div>
+        </li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/ro/projects/" class="ls-mb-link">Proiecte</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-3" aria-expanded="false" aria-controls="mb-sec-3" aria-label="Proiecte">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-3" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/ro/projects/" class="ls-mb-sublink">Toate proiectele</a></li><li class="ls-mb-subitem"><a href="/ro/projects/#featured" class="ls-mb-sublink">Cuvânt cheie Blueprints</a></li><li class="ls-mb-subitem">
+          <div class="ls-mb-subrow">
+            <a href="/ro/industries/" class="ls-mb-sublink">Industrii</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-3-2" aria-expanded="false" aria-controls="mb-sec-3-2" aria-label="Industrii">
+              <svg class="ls-icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-3-2" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/ro/industries/logistics-supply-chain/" class="ls-mb-sublink">Logistică și lanț de aprovizionare</a></li><li class="ls-mb-subitem"><a href="/ro/industries/ecommerce-retail/" class="ls-mb-sublink">Comerţ electronic şi retail</a></li><li class="ls-mb-subitem"><a href="/ro/industries/healthcare-wellness/" class="ls-mb-sublink">Sănătate &amp; Wellness</a></li><li class="ls-mb-subitem"><a href="/ro/industries/finance-billing-systems/" class="ls-mb-sublink">Finanțe &amp; sisteme de facturare</a></li><li class="ls-mb-subitem"><a href="/ro/industries/real-estate-construction/" class="ls-mb-sublink">Proprietăți și construcții</a></li><li class="ls-mb-subitem"><a href="/ro/industries/education-edtech/" class="ls-mb-sublink">Educație &amp; EdTech</a></li><li class="ls-mb-subitem"><a href="/ro/industries/hospitality-travel/" class="ls-mb-sublink">Ospitalitate &amp; Călătorie</a></li><li class="ls-mb-subitem"><a href="/ro/industries/saas-tech-startups/" class="ls-mb-sublink">SaaS &amp; Tehnologie Startup</a></li></ul>
+          </div>
+        </li></ul>
+          </div>
+        </li><li class="ls-mb-item"><a href="/ro/testimonials/" class="ls-mb-link">Testimoniale</a></li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/ro/expansion/" class="ls-mb-link">Extindere</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-5" aria-expanded="false" aria-controls="mb-sec-5" aria-label="Extindere">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-5" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/ro/expansion/" class="ls-mb-sublink">Pachetul global</a></li><li class="ls-mb-subitem"><a href="/ro/expansion/international-agencies/" class="ls-mb-sublink">Agenţii internaţionale</a></li><li class="ls-mb-subitem"><a href="/ro/expansion/strategic-partnerships/" class="ls-mb-sublink">Parteneriate strategice</a></li><li class="ls-mb-subitem"><a href="/ro/careers/" class="ls-mb-sublink">Cariere</a></li></ul>
+          </div>
+        </li><li class="ls-mb-item">
+          <div class="ls-mb-row">
+            <a href="/ro/training-lab/" class="ls-mb-link">Cursuri</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-6" aria-expanded="false" aria-controls="mb-sec-6" aria-label="Cursuri">
+              <svg class="ls-icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-6" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/ro/training-lab/" class="ls-mb-sublink">Laboratorul de pregătire a studiilor</a></li><li class="ls-mb-subitem">
+          <div class="ls-mb-subrow">
+            <a href="/ro/training-lab/#tracks" class="ls-mb-sublink">Programe de formare</a>
+            <button type="button" class="ls-mb-expand" data-mb-toggle="mb-sec-6-1" aria-expanded="false" aria-controls="mb-sec-6-1" aria-label="Programe de formare">
+              <svg class="ls-icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div id="mb-sec-6-1" class="ls-mb-collapse" hidden>
+            <ul class="ls-mb-sublist"><li class="ls-mb-subitem"><a href="/ro/training-lab/full-stack-web-engineering/" class="ls-mb-sublink">Inginerie web full-stack</a></li><li class="ls-mb-subitem"><a href="/ro/training-lab/mobile-app-development/" class="ls-mb-sublink">Dezvoltarea aplicațiilor mobile</a></li><li class="ls-mb-subitem"><a href="/ro/training-lab/backend-apis-database-architecture/" class="ls-mb-sublink">Managementul datelor și integrarea</a></li><li class="ls-mb-subitem"><a href="/ro/training-lab/ui-ux-product-systems/" class="ls-mb-sublink">UI/UX și sistemele de produse</a></li><li class="ls-mb-subitem"><a href="/ro/training-lab/qa-testing-automation/" class="ls-mb-sublink">QA, testare și automatizare</a></li><li class="ls-mb-subitem"><a href="/ro/training-lab/ai-workflow-automation/" class="ls-mb-sublink">Curs de automatizare a fluxurilor de lucru cu IA</a></li></ul>
+          </div>
+        </li><li class="ls-mb-subitem"><a href="/ro/training-lab/#journey" class="ls-mb-sublink">Călătoria învățării</a></li><li class="ls-mb-subitem"><a href="/ro/training-lab/#apply" class="ls-mb-sublink">Aplicații Cohort</a></li><li class="ls-mb-subitem"><a href="/ro/training-lab/#faqs" class="ls-mb-sublink">Întrebări frecvente</a></li></ul>
+          </div>
+        </li></ul>
+      </nav>
+      <div class="ls-mb-foot">
+        <p class="ls-mb-legal">LoopSpring Technologies &amp; Consultancy Pvt. Ltd.</p>
+      </div>
+    </aside>
+  </div>
+
+  
+  <script src="/assets/js/loopspring-app.js?v=43f416dce9" defer></script>
+</body>
+</html>
